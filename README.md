@@ -44,7 +44,7 @@ I enjoy connecting the pieces that make an ML application useful beyond a notebo
 
 **[FastAPI Docker ML Serving](https://github.com/erfantk25-lab/fastapi-docker-ml-serving)**
 
-<p><a href="https://erfantk25-lab.github.io/fastapi-docker-ml-serving/demo/"><img src="https://img.shields.io/badge/LIVE%20DEMO-Try%20the%20API-42D9F5?style=for-the-badge&labelColor=071426" alt="Try the live demo"></a> <a href="https://github.com/erfantk25-lab/fastapi-docker-ml-serving/actions"><img src="https://img.shields.io/badge/CI-GitHub%20Actions-2088FF?style=for-the-badge&labelColor=071426" alt="GitHub Actions"></a></p>
+<p><a href="https://github.com/erfantk25-lab/fastapi-docker-ml-serving/blob/main/src/churn/demo.html"><img src="https://img.shields.io/badge/DEMO%20UI-View%20source-42D9F5?style=for-the-badge&labelColor=071426" alt="View demo UI source"></a> <a href="https://github.com/erfantk25-lab/fastapi-docker-ml-serving/actions"><img src="https://img.shields.io/badge/CI-GitHub%20Actions-2088FF?style=for-the-badge&labelColor=071426" alt="GitHub Actions"></a></p>
 
 An end-to-end customer churn project focused on dependable model delivery, from data checks and model evaluation to a containerized prediction API.
 
