@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/erfantk25-lab/erfantk25-lab/main/banner.svg?v=20261203d" alt="Erfan Tahmasebi — MLOps Engineering Projects" width="100%">
+  <img src="https://raw.githubusercontent.com/erfantk25-lab/erfantk25-lab/main/banner.svg?v=20261203e" alt="Erfan Tahmasebi — MLOps Engineering Projects" width="100%">
 </p>
 
 <p align="center">
