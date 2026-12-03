@@ -1,101 +1,83 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1500" height="320" viewBox="0 0 1500 320" role="img" aria-labelledby="title desc">
   <title id="title">Erfan Tahmasebi — MLOps and AI Engineering</title>
-  <desc id="desc">A white and pale blue portfolio banner in the same visual style as the project banners, with a machine learning emblem, engineering focus, and model-serving illustration.</desc>
+  <desc id="desc">A light, modern engineering portfolio banner with an abstract machine-learning systems pipeline connecting data, models, APIs and deployment.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset=".55" stop-color="#f4faff"/>
-      <stop offset="1" stop-color="#eef8fd"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#43d9f5"/>
-      <stop offset=".52" stop-color="#647bff"/>
-      <stop offset="1" stop-color="#b36bff"/>
-    </linearGradient>
-    <linearGradient id="2493bfnt" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#43d9f5"/>
-      <stop offset=".52" stop-color="#647bff"/>
-      <stop offset="1" stop-color="#b36bff"/>
-    </linearGradient>
-    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="1" stop-color="#f4faff"/>
-    </linearGradient>
-    <radialGradient id="glow">
-      <stop offset="0" stop-color="#2493bf" stop-opacity=".38"/>
-      <stop offset="1" stop-color="#2493bf" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="11"/>
-    </filter>
-    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
-      <path d="M42 0H0V42" fill="none" stroke="#2493bf" stroke-opacity=".08" stroke-width="1"/>
-    </pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".56" stop-color="#f4faff"/><stop offset="1" stop-color="#edf7fc"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#43d9f5"/><stop offset=".52" stop-color="#647bff"/><stop offset="1" stop-color="#b36bff"/></linearGradient>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf6fc"/></linearGradient>
+    <radialGradient id="halo"><stop offset="0" stop-color="#43d9f5" stop-opacity=".24"/><stop offset="1" stop-color="#43d9f5" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#2493bf" stroke-opacity=".075" stroke-width="1"/></pattern>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="7"/><feOffset dy="5"/><feComponentTransfer><feFuncA type="linear" slope=".12"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   </defs>
   <rect width="1500" height="320" rx="26" fill="url(#bg)"/>
   <rect width="1500" height="320" rx="26" fill="url(#grid)"/>
-  <ellipse cx="1285" cy="155" rx="310" ry="220" fill="url(#glow)"/>
-  <ellipse cx="1150" cy="280" rx="330" ry="95" fill="#2493bf" opacity=".13" filter="url(#softGlow)"/>
-  <path d="M0 270C190 210 310 320 510 276S840 205 1010 258s310 42 490-38v100H0Z" fill="#f4faff" opacity=".8"/>
-  <path d="M0 285C200 225 330 326 520 285S850 225 1020 270s330 28 480-45" fill="none" stroke="url(#2493bfnt)" stroke-width="3" opacity=".65"/>
-  <path d="M0 304C220 250 350 335 545 300s310-58 500-18 330 22 455-25" fill="none" stroke="#43d9f5" stroke-width="1.5" opacity=".28"/>
+  <ellipse cx="1195" cy="148" rx="360" ry="250" fill="url(#halo)"/>
+  <path d="M0 278C205 225 355 321 555 278s320-59 510-19 300 31 435-23v84H0Z" fill="#eaf6fc" opacity=".8"/>
+  <path d="M0 291C210 239 365 330 560 294s320-52 505-15 305 23 435-31" fill="none" stroke="url(#accent)" stroke-width="2.5" opacity=".55"/>
+  <rect x="25" y="24" width="1450" height="272" rx="25" fill="none" stroke="#2493bf" stroke-opacity=".2" stroke-width="2"/>
 
-  <!-- Machine-learning network emblem -->
-  <g transform="translate(76 76)" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="92" cy="86" r="83" fill="#f4faff" fill-opacity=".85" stroke="url(#2493bfnt)" stroke-width="4.5"/>
-    <path d="M48 57 91 35l44 23v54l-43 25-44-25Z" fill="#ffffff" stroke="#2493bf" stroke-width="3.5"/>
-    <path d="m48 57 44 26 43-25M92 83v54" fill="none" stroke="#2493bf" stroke-width="3"/>
-    <path d="m48 111 44-28 43 29" fill="none" stroke="#2493bf" stroke-width="2.5" opacity=".7"/>
-    <g fill="#43d9f5" stroke="#ffffff" stroke-width="2.5">
-      <circle cx="48" cy="57" r="8"/><circle cx="92" cy="35" r="8"/><circle cx="135" cy="58" r="8"/>
-      <circle cx="48" cy="111" r="8"/><circle cx="92" cy="137" r="8"/><circle cx="135" cy="111" r="8"/>
-    </g>
-    <circle cx="92" cy="83" r="12" fill="#647bff" stroke="#ffffff" stroke-width="3"/>
-    <path d="M92 13V2M24 86H9M160 86h15" stroke="#2493bf" stroke-width="3.5"/>
-    <circle cx="92" cy="1" r="5" fill="#b36bff"/>
+  <!-- Compact identity mark -->
+  <g transform="translate(78 82)" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="82" cy="78" r="72" fill="#ffffff" fill-opacity=".72" stroke="url(#accent)" stroke-width="4"/>
+    <path d="M42 49 82 27l40 22v53l-40 23-40-23Z" fill="url(#tile)" stroke="#2493bf" stroke-width="3"/>
+    <path d="M42 49 82 72l40-23M82 72v53" fill="none" stroke="#2493bf" stroke-width="2.8"/>
+    <path d="M56 59v27m13-20v35m27-35v35m13-42v27" stroke="url(#accent)" stroke-width="5"/>
+    <circle cx="82" cy="72" r="8" fill="#647bff" stroke="#ffffff" stroke-width="2"/>
+    <path d="M82 6V-5M10 78H-3M154 78h13" stroke="#2493bf" stroke-width="3"/>
+    <circle cx="82" cy="-6" r="5" fill="#b36bff"/>
   </g>
 
-  <!-- Profile typography follows the project-banner hierarchy -->
+  <!-- Main identity and focus -->
   <g font-family="Inter, Segoe UI, Arial, sans-serif">
-    <text x="315" y="66" font-size="14" font-weight="700" letter-spacing="3" fill="#2493bf">PERSONAL PORTFOLIO  /  ENGINEERING</text>
-    <text x="310" y="137" font-size="58" font-weight="760" letter-spacing="-1" fill="#000000">Erfan</text>
-    <text x="470" y="137" font-size="58" font-weight="760" letter-spacing="-1" fill="url(#2493bfnt)">Tahmasebi</text>
-    <text x="314" y="184" font-size="26" font-weight="650" fill="url(#2493bfnt)">MLOps &amp; AI Engineering</text>
-    <rect x="314" y="204" width="430" height="2" rx="1" fill="url(#2493bfnt)" opacity=".85"/>
-    <text x="314" y="239" font-size="18" fill="#000000">Building reliable machine learning systems.</text>
-    <text x="314" y="271" font-size="12.5" letter-spacing="1.2" fill="#2493bf">PYTHON  ·  FASTAPI  ·  DOCKER  ·  MLFLOW  ·  CI / CD</text>
+    <text x="285" y="64" font-size="14" font-weight="700" letter-spacing="3" fill="#2493bf">PERSONAL PORTFOLIO  /  MACHINE LEARNING SYSTEMS</text>
+    <text x="280" y="137" font-size="58" font-weight="760" letter-spacing="-1.2" fill="#152b3b">Erfan</text>
+    <text x="435" y="137" font-size="58" font-weight="760" letter-spacing="-1.2" fill="url(#accent)">Tahmasebi</text>
+    <text x="284" y="184" font-size="27" font-weight="650" fill="#2493bf">MLOps &amp; AI Engineering</text>
+    <rect x="284" y="204" width="445" height="2.5" rx="1.25" fill="url(#accent)" opacity=".85"/>
+    <text x="284" y="239" font-size="18" fill="#263e50">Turning machine learning into reliable, usable systems.</text>
+    <text x="284" y="271" font-size="12.5" font-weight="650" letter-spacing="1.35" fill="#2493bf">PYTHON  ·  FASTAPI  ·  DOCKER  ·  MLFLOW  ·  CI / CD</text>
   </g>
 
-  <!-- Large neural-brain emblem: a distinct visual for AI engineering -->
-  <g transform="translate(1035 20)" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="205" cy="140" r="118" fill="#ffffff" fill-opacity=".72" stroke="#2493bf" stroke-opacity=".22" stroke-width="2"/>
-    <circle cx="205" cy="140" r="99" fill="none" stroke="url(#2493bfnt)" stroke-width="3" stroke-dasharray="5 9" opacity=".7"/>
-    <path d="M205 50c-24-25-67-18-78 13-27-4-48 18-42 44-23 16-20 51 3 64-4 30 23 50 49 43 14 25 48 27 68 8Z"
-          fill="#f4faff" stroke="url(#2493bfnt)" stroke-width="5"/>
-    <path d="M205 50c24-25 67-18 78 13 27-4 48 18 42 44 23 16 20 51-3 64 4 30-23 50-49 43-14 25-48 27-68 8Z"
-          fill="#eef8fd" stroke="url(#2493bfnt)" stroke-width="5"/>
-    <path d="M205 50v172M155 76l22 24-13 25 23 18-17 26 25 30M255 76l-22 24 13 25-23 18 17 26-25 30"
-          fill="none" stroke="#2493bf" stroke-width="3" opacity=".8"/>
-    <g fill="#ffffff" stroke="#647bff" stroke-width="3">
-      <circle cx="155" cy="76" r="8"/><circle cx="177" cy="100" r="7"/><circle cx="164" cy="125" r="8"/>
-      <circle cx="187" cy="143" r="7"/><circle cx="170" cy="169" r="8"/><circle cx="195" cy="199" r="7"/>
-      <circle cx="255" cy="76" r="8"/><circle cx="233" cy="100" r="7"/><circle cx="246" cy="125" r="8"/>
-      <circle cx="223" cy="143" r="7"/><circle cx="240" cy="169" r="8"/><circle cx="215" cy="199" r="7"/>
+  <!-- Distinct systems-pipeline illustration -->
+  <g transform="translate(850 38)" font-family="Inter, Segoe UI, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M84 114H168M250 114h84M416 114h73" fill="none" stroke="url(#accent)" stroke-width="4" stroke-dasharray="7 8"/>
+    <path d="m157 105 11 9-11 9m84-18 11 9-11 9m84-18 11 9-11 9m73-18 11 9-11 9" fill="none" stroke="#2493bf" stroke-width="2.5"/>
+    <g filter="url(#shadow)">
+      <g transform="translate(0 60)">
+        <rect width="168" height="112" rx="18" fill="url(#tile)" stroke="#2493bf" stroke-width="2"/>
+        <circle cx="84" cy="34" r="19" fill="#e5f8fd" stroke="#43d9f5" stroke-width="2.5"/>
+        <path d="M72 30h24M72 38h24M78 22v32m12-32v32" stroke="#2493bf" stroke-width="2"/>
+        <text x="84" y="82" text-anchor="middle" font-size="15" font-weight="700" fill="#18384c">DATA</text>
+        <text x="84" y="99" text-anchor="middle" font-size="10" letter-spacing="1.2" fill="#2493bf">QUALITY</text>
+      </g>
+      <g transform="translate(168 60)">
+        <rect width="166" height="112" rx="18" fill="url(#tile)" stroke="#647bff" stroke-width="2"/>
+        <circle cx="83" cy="34" r="19" fill="#f0efff" stroke="#647bff" stroke-width="2.5"/>
+        <g fill="#ffffff" stroke="#647bff" stroke-width="2"><circle cx="74" cy="28" r="4"/><circle cx="92" cy="28" r="4"/><circle cx="83" cy="43" r="4"/></g>
+        <path d="m77 30 4 9m5-9-2 9" stroke="#647bff" stroke-width="2"/>
+        <text x="83" y="82" text-anchor="middle" font-size="15" font-weight="700" fill="#18384c">MODEL</text>
+        <text x="83" y="99" text-anchor="middle" font-size="10" letter-spacing="1.2" fill="#647bff">TRAIN &amp; TRACK</text>
+      </g>
+      <g transform="translate(334 60)">
+        <rect width="166" height="112" rx="18" fill="url(#tile)" stroke="#2493bf" stroke-width="2"/>
+        <circle cx="83" cy="34" r="19" fill="#e5f8fd" stroke="#2493bf" stroke-width="2.5"/>
+        <path d="M73 27h20v14H73zM78 22v5m10-5v5M78 41v6m10-6v6" fill="none" stroke="#2493bf" stroke-width="2"/>
+        <text x="83" y="82" text-anchor="middle" font-size="15" font-weight="700" fill="#18384c">API</text>
+        <text x="83" y="99" text-anchor="middle" font-size="10" letter-spacing="1.2" fill="#2493bf">SERVING</text>
+      </g>
+      <g transform="translate(500 60)">
+        <rect width="166" height="112" rx="18" fill="url(#tile)" stroke="#b36bff" stroke-width="2"/>
+        <circle cx="83" cy="34" r="19" fill="#f7efff" stroke="#b36bff" stroke-width="2.5"/>
+        <path d="M69 38h28M73 30h20M77 22h12M77 38v8m12-8v8" fill="none" stroke="#8c63d9" stroke-width="2.5"/>
+        <text x="83" y="82" text-anchor="middle" font-size="15" font-weight="700" fill="#18384c">DEPLOY</text>
+        <text x="83" y="99" text-anchor="middle" font-size="10" letter-spacing="1.2" fill="#8c63d9">MONITOR</text>
+      </g>
     </g>
-    <g fill="#43d9f5" stroke="#ffffff" stroke-width="2">
-      <circle cx="205" cy="50" r="8"/><circle cx="127" cy="107" r="7"/><circle cx="127" cy="171" r="7"/>
-      <circle cx="283" cy="107" r="7"/><circle cx="283" cy="171" r="7"/><circle cx="205" cy="222" r="8"/>
-    </g>
-    <g fill="none" stroke="#2493bf" stroke-width="2.5" opacity=".65">
-      <path d="M87 52 115 73l12 34M323 52l-28 21-12 34M76 210l35-17 16-22M334 210l-35-17-16-22"/>
-      <path d="M205 22V5M205 258v17M91 140H67M319 140h24"/>
-    </g>
-    <g fill="#b36bff">
-      <circle cx="115" cy="73" r="5"/><circle cx="295" cy="73" r="5"/>
-      <circle cx="111" cy="193" r="5"/><circle cx="299" cy="193" r="5"/>
-    </g>
-    <path d="M68 285h274" stroke="url(#2493bfnt)" stroke-width="3" opacity=".6"/>
-    <text x="205" y="307" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="3" fill="#2493bf">NEURAL SYSTEMS</text>
+    <path d="M84 183v23h582v-23" fill="none" stroke="#2493bf" stroke-opacity=".38" stroke-width="2"/>
+    <rect x="226" y="194" width="298" height="38" rx="19" fill="#ffffff" stroke="#2493bf" stroke-opacity=".35"/>
+    <circle cx="248" cy="213" r="5" fill="#43d9f5"/>
+    <text x="375" y="218" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="1.5" fill="#2493bf">END-TO-END ML LIFECYCLE</text>
+    <g fill="#b36bff"><circle cx="40" cy="24" r="4"/><circle cx="630" cy="28" r="5"/><circle cx="680" cy="205" r="4"/></g>
+    <g fill="none" stroke="#2493bf" stroke-opacity=".45" stroke-width="2"><path d="M20 14h35m-17-17v34M650 18h35m-17-17v34"/></g>
   </g>
-  <rect x="25" y="24" width="1450" height="272" rx="25" fill="none" stroke="#2493bf" stroke-opacity=".20" stroke-width="2"/>
 </svg>
