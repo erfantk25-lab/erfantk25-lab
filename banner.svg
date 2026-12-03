@@ -66,22 +66,41 @@
     <text x="314" y="271" font-size="12.5" letter-spacing="1.2" fill="#2493bf">PYTHON  ·  FASTAPI  ·  DOCKER  ·  MLFLOW  ·  CI / CD</text>
   </g>
 
-  <!-- Model-serving and deployment illustration -->
-  <g transform="translate(1055 42)" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M96 30V8" stroke="#2493bf" stroke-width="5"/>
-    <circle cx="96" cy="2" r="8" fill="#2493bf"/>
-    <rect x="25" y="42" width="142" height="137" rx="30" fill="url(#panel)" stroke="url(#2493bfnt)" stroke-width="5"/>
-    <rect x="43" y="61" width="106" height="86" rx="17" fill="#ffffff" stroke="#2493bf" stroke-width="2"/>
-    <circle cx="58" cy="76" r="4" fill="#43d9f5"/>
-    <circle cx="72" cy="76" r="4" fill="#647bff"/>
-    <circle cx="86" cy="76" r="4" fill="#b36bff"/>
-    <path d="M55 126 77 105l17 10 29-29 12 10" fill="none" stroke="#2493bf" stroke-width="4"/>
-    <path d="M56 135h78" stroke="#647bff" stroke-width="2" opacity=".7"/>
-    <path d="M12 82H0v55h18M180 82h13v55h-19" fill="none" stroke="#2493bf" stroke-width="7"/>
-    <path d="M65 180v17m62-17v17" stroke="#2493bf" stroke-width="8"/>
-    <rect x="47" y="193" width="100" height="13" rx="6.5" fill="#2493bf"/>
-    <path d="M15 231q81-33 162 0v28q-81-33-162 0Z" fill="#f4faff" stroke="#2493bf" stroke-width="3"/>
-    <path d="M96 232v28" stroke="#2493bf" stroke-width="3"/>
+  <!-- Cloud deployment illustration with connected data, API and monitoring modules -->
+  <g transform="translate(1042 34)" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Cloud platform -->
+    <path d="M47 111h137a39 39 0 0 0 3-78 51 51 0 0 0-97-10 39 39 0 0 0-43 88Z"
+          fill="url(#panel)" stroke="url(#2493bfnt)" stroke-width="5"/>
+    <path d="M91 72h56M119 44v56" stroke="#2493bf" stroke-width="3" opacity=".22"/>
+    <circle cx="119" cy="72" r="23" fill="#ffffff" stroke="#2493bf" stroke-width="2.5"/>
+    <path d="M119 57v20m-8-8 8 8 8-8" fill="none" stroke="#2493bf" stroke-width="4"/>
+    <path d="M119 100v28M32 146h174" stroke="#2493bf" stroke-width="3" opacity=".7"/>
+    <path d="M32 128v18m87-18v18m87-18v18" stroke="#2493bf" stroke-width="3" opacity=".7"/>
+    <!-- Connected service modules -->
+    <g fill="url(#panel)" stroke="#2493bf" stroke-width="2.5">
+      <rect x="4" y="146" width="56" height="59" rx="12"/>
+      <rect x="91" y="146" width="56" height="59" rx="12"/>
+      <rect x="178" y="146" width="56" height="59" rx="12"/>
+    </g>
+    <!-- Data module -->
+    <g fill="none" stroke="#2493bf" stroke-width="2.7">
+      <ellipse cx="32" cy="164" rx="13" ry="5"/>
+      <path d="M19 164v20c0 3 6 6 13 6s13-3 13-6v-20M19 174c0 3 6 6 13 6s13-3 13-6"/>
+    </g>
+    <!-- API module -->
+    <g fill="none" stroke="#647bff" stroke-width="3">
+      <path d="M103 166h12m-12 9h30m-30 9h19"/>
+      <path d="m125 162 7 4-7 4"/>
+    </g>
+    <!-- Monitoring module -->
+    <g fill="none" stroke="#2493bf" stroke-width="2.8">
+      <path d="M190 188v-12l8-7 8 4 9-12"/>
+      <path d="M190 191h32"/>
+      <circle cx="190" cy="176" r="2.5" fill="#43d9f5" stroke="none"/>
+      <circle cx="206" cy="173" r="2.5" fill="#647bff" stroke="none"/>
+      <circle cx="215" cy="161" r="2.5" fill="#b36bff" stroke="none"/>
+    </g>
+    <path d="M14 218h214" stroke="#43d9f5" stroke-width="2" opacity=".45" stroke-dasharray="4 7"/>
   </g>
 
   <!-- Compact status cards echo the project-banner details -->
