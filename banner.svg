@@ -66,56 +66,36 @@
     <text x="314" y="271" font-size="12.5" letter-spacing="1.2" fill="#2493bf">PYTHON  ·  FASTAPI  ·  DOCKER  ·  MLFLOW  ·  CI / CD</text>
   </g>
 
-  <!-- Cloud deployment illustration with connected data, API and monitoring modules -->
-  <g transform="translate(1042 34)" stroke-linecap="round" stroke-linejoin="round">
-    <!-- Cloud platform -->
-    <path d="M47 111h137a39 39 0 0 0 3-78 51 51 0 0 0-97-10 39 39 0 0 0-43 88Z"
-          fill="url(#panel)" stroke="url(#2493bfnt)" stroke-width="5"/>
-    <path d="M91 72h56M119 44v56" stroke="#2493bf" stroke-width="3" opacity=".22"/>
-    <circle cx="119" cy="72" r="23" fill="#ffffff" stroke="#2493bf" stroke-width="2.5"/>
-    <path d="M119 57v20m-8-8 8 8 8-8" fill="none" stroke="#2493bf" stroke-width="4"/>
-    <path d="M119 100v28M32 146h174" stroke="#2493bf" stroke-width="3" opacity=".7"/>
-    <path d="M32 128v18m87-18v18m87-18v18" stroke="#2493bf" stroke-width="3" opacity=".7"/>
-    <!-- Connected service modules -->
-    <g fill="url(#panel)" stroke="#2493bf" stroke-width="2.5">
-      <rect x="4" y="146" width="56" height="59" rx="12"/>
-      <rect x="91" y="146" width="56" height="59" rx="12"/>
-      <rect x="178" y="146" width="56" height="59" rx="12"/>
+  <!-- Large neural-brain emblem: a distinct visual for AI engineering -->
+  <g transform="translate(1035 20)" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="205" cy="140" r="118" fill="#ffffff" fill-opacity=".72" stroke="#2493bf" stroke-opacity=".22" stroke-width="2"/>
+    <circle cx="205" cy="140" r="99" fill="none" stroke="url(#2493bfnt)" stroke-width="3" stroke-dasharray="5 9" opacity=".7"/>
+    <path d="M205 50c-24-25-67-18-78 13-27-4-48 18-42 44-23 16-20 51 3 64-4 30 23 50 49 43 14 25 48 27 68 8Z"
+          fill="#f4faff" stroke="url(#2493bfnt)" stroke-width="5"/>
+    <path d="M205 50c24-25 67-18 78 13 27-4 48 18 42 44 23 16 20 51-3 64 4 30-23 50-49 43-14 25-48 27-68 8Z"
+          fill="#eef8fd" stroke="url(#2493bfnt)" stroke-width="5"/>
+    <path d="M205 50v172M155 76l22 24-13 25 23 18-17 26 25 30M255 76l-22 24 13 25-23 18 17 26-25 30"
+          fill="none" stroke="#2493bf" stroke-width="3" opacity=".8"/>
+    <g fill="#ffffff" stroke="#647bff" stroke-width="3">
+      <circle cx="155" cy="76" r="8"/><circle cx="177" cy="100" r="7"/><circle cx="164" cy="125" r="8"/>
+      <circle cx="187" cy="143" r="7"/><circle cx="170" cy="169" r="8"/><circle cx="195" cy="199" r="7"/>
+      <circle cx="255" cy="76" r="8"/><circle cx="233" cy="100" r="7"/><circle cx="246" cy="125" r="8"/>
+      <circle cx="223" cy="143" r="7"/><circle cx="240" cy="169" r="8"/><circle cx="215" cy="199" r="7"/>
     </g>
-    <!-- Data module -->
-    <g fill="none" stroke="#2493bf" stroke-width="2.7">
-      <ellipse cx="32" cy="164" rx="13" ry="5"/>
-      <path d="M19 164v20c0 3 6 6 13 6s13-3 13-6v-20M19 174c0 3 6 6 13 6s13-3 13-6"/>
+    <g fill="#43d9f5" stroke="#ffffff" stroke-width="2">
+      <circle cx="205" cy="50" r="8"/><circle cx="127" cy="107" r="7"/><circle cx="127" cy="171" r="7"/>
+      <circle cx="283" cy="107" r="7"/><circle cx="283" cy="171" r="7"/><circle cx="205" cy="222" r="8"/>
     </g>
-    <!-- API module -->
-    <g fill="none" stroke="#647bff" stroke-width="3">
-      <path d="M103 166h12m-12 9h30m-30 9h19"/>
-      <path d="m125 162 7 4-7 4"/>
+    <g fill="none" stroke="#2493bf" stroke-width="2.5" opacity=".65">
+      <path d="M87 52 115 73l12 34M323 52l-28 21-12 34M76 210l35-17 16-22M334 210l-35-17-16-22"/>
+      <path d="M205 22V5M205 258v17M91 140H67M319 140h24"/>
     </g>
-    <!-- Monitoring module -->
-    <g fill="none" stroke="#2493bf" stroke-width="2.8">
-      <path d="M190 188v-12l8-7 8 4 9-12"/>
-      <path d="M190 191h32"/>
-      <circle cx="190" cy="176" r="2.5" fill="#43d9f5" stroke="none"/>
-      <circle cx="206" cy="173" r="2.5" fill="#647bff" stroke="none"/>
-      <circle cx="215" cy="161" r="2.5" fill="#b36bff" stroke="none"/>
+    <g fill="#b36bff">
+      <circle cx="115" cy="73" r="5"/><circle cx="295" cy="73" r="5"/>
+      <circle cx="111" cy="193" r="5"/><circle cx="299" cy="193" r="5"/>
     </g>
-    <path d="M14 218h214" stroke="#43d9f5" stroke-width="2" opacity=".45" stroke-dasharray="4 7"/>
-  </g>
-
-  <!-- Compact status cards echo the project-banner details -->
-  <g font-family="Inter, Segoe UI, Arial, sans-serif">
-    <g transform="translate(1285 67)">
-      <rect width="157" height="54" rx="12" fill="#f4faff" stroke="#2493bf" stroke-width="1.5"/>
-      <circle cx="23" cy="27" r="8" fill="#43d9f5"/>
-      <path d="m19 27 3 3 6-7" fill="none" stroke="#ffffff" stroke-width="2.5"/>
-      <text x="43" y="34" font-size="16" fill="#000000">Models ready</text>
-    </g>
-    <g transform="translate(1302 139)">
-      <rect width="140" height="54" rx="12" fill="#f4faff" stroke="#2493bf" stroke-width="1.5"/>
-      <path d="M17 17h15v20H17zM20 22h9M20 28h9M20 33h6" fill="none" stroke="#2493bf" stroke-width="2"/>
-      <text x="43" y="34" font-size="16" fill="#000000">CI / CD</text>
-    </g>
+    <path d="M68 285h274" stroke="url(#2493bfnt)" stroke-width="3" opacity=".6"/>
+    <text x="205" y="307" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="3" fill="#2493bf">NEURAL SYSTEMS</text>
   </g>
   <rect x="25" y="24" width="1450" height="272" rx="25" fill="none" stroke="#2493bf" stroke-opacity=".20" stroke-width="2"/>
 </svg>
