@@ -1,169 +1,180 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/erfantk25-lab/erfantk25-lab/main/banner.svg?v=20261203h" alt="Erfan Tahmasebi — MLOps Engineering Projects" width="100%">
+  <img src="https://raw.githubusercontent.com/erfantk25-lab/erfantk25-lab/main/banner.svg?v=20261204" alt="Erfan Tahmasebi — MLOps Engineering Portfolio" width="100%">
 </p>
 
 <p align="center">
-  <strong>MLOps Engineering Student · Stockholm, Sweden</strong><br>
+  <strong>MLOps Engineering Student · Nackademin · Stockholm, Sweden</strong><br>
   Building reliable machine learning systems — from data quality and model training to APIs, containers and deployment.
 </p>
 
 <p align="center">
-  <a href="https://erfantk25-lab.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-Visit%20website-42D9F5?style=for-the-badge&labelColor=071426" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/erfan-tahmasbikondroodi/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-42D9F5?style=for-the-badge&logo=linkedin&logoColor=42D9F5&labelColor=071426" alt="LinkedIn"></a>
-  <a href="mailto:erfan.tahmasbikondroodi@yh.nackademin.se"><img src="https://img.shields.io/badge/EMAIL-Contact%20me-42D9F5?style=for-the-badge&logo=gmail&logoColor=42D9F5&labelColor=071426" alt="Email"></a>
+  <a href="https://erfantk25-lab.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-Visit%20website-2493BF?style=for-the-badge&labelColor=F4F7FC" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/erfan-tahmasbikondroodi/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-347FAF?style=for-the-badge&logo=linkedin&logoColor=FFFFFF&labelColor=F4F7FC" alt="LinkedIn"></a>
+  <a href="mailto:erfan.tahmasbikondroodi@yh.nackademin.se"><img src="https://img.shields.io/badge/EMAIL-Contact-587FB8?style=for-the-badge&logo=gmail&logoColor=FFFFFF&labelColor=F4F7FC" alt="Email"></a>
 </p>
 
 <p align="center">
-  <a href="https://www.python.org/" title="Python"><img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" height="44"></a>
-  <a href="https://pandera.readthedocs.io/" title="Pandera"><img src="https://raw.githubusercontent.com/unionai-oss/pandera/main/docs/source/_static/pandera-favicon.png" alt="Pandera" height="44"></a>
-  <a href="https://scikit-learn.org/" title="scikit-learn"><img src="https://cdn.simpleicons.org/scikitlearn/F7931E" alt="scikit-learn" height="44"></a>
-  <a href="https://mlflow.org/" title="MLflow"><img src="https://cdn.simpleicons.org/mlflow/0194E2" alt="MLflow" height="44"></a>
-  <a href="https://fastapi.tiangolo.com/" title="FastAPI"><img src="https://cdn.simpleicons.org/fastapi/009688" alt="FastAPI" height="44"></a>
-  <a href="https://www.docker.com/" title="Docker"><img src="https://cdn.simpleicons.org/docker/2496ED" alt="Docker" height="44"></a>
-  <a href="https://github.com/features/actions" title="GitHub Actions"><img src="https://cdn.simpleicons.org/githubactions/2088FF" alt="GitHub Actions" height="44"></a>
+  <sub>ML SERVING&nbsp;&nbsp; / &nbsp;&nbsp;DATA QUALITY&nbsp;&nbsp; / &nbsp;&nbsp;CI/CD&nbsp;&nbsp; / &nbsp;&nbsp;CONTAINERS&nbsp;&nbsp; / &nbsp;&nbsp;OBSERVABILITY</sub>
 </p>
 
 ---
 
-## What I focus on
+## Engineering focus
 
-- **Machine learning systems** — data validation, model training and evaluation, experiment tracking, and inference APIs.
-- **MLOps & delivery** — Docker, CI/CD, automated testing, reproducible workflows, and deployment fundamentals.
-- **LLM & connected systems** — retrieval-augmented generation, evaluation and tracing, edge telemetry, and monitoring.
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <strong>01 · ML systems</strong><br>
+      <sub>Data validation, model training and evaluation, experiment tracking, inference APIs.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <strong>02 · MLOps & delivery</strong><br>
+      <sub>Docker, CI/CD, automated testing, reproducible workflows and deployment fundamentals.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <strong>03 · Connected systems</strong><br>
+      <sub>RAG applications, LLM evaluation, edge telemetry, data pipelines and monitoring.</sub>
+    </td>
+  </tr>
+</table>
 
-I enjoy connecting the pieces that make an ML application useful beyond a notebook: reliable inputs, measurable models, maintainable services, and repeatable delivery.
+I enjoy connecting the pieces that make an ML application useful beyond a notebook: reliable inputs, measurable models, maintainable services and repeatable delivery.
 
 ---
 
-## Featured projects
+## Selected projects
 
-### 01 · Customer Churn MLOps
+### 01 · Study Buddy RAG
 <p align="center">
-  <img src="./fastapi-ml-serving-banner.svg" alt="Customer Churn MLOps — FastAPI, Docker and model serving" width="100%">
+  <img src="./study-buddy-banner.svg" alt="Study Buddy RAG project banner" width="100%">
+</p>
+
+**[Fullstack LLMOps Project](https://github.com/LAjoyan/Fullstack_LLMops_Project)** · <sub>COLLABORATIVE TEAM PROJECT</sub>
+
+A full-stack Retrieval-Augmented Generation application that turns lecture transcriptions into an interactive study assistant for course questions, quizzes, flashcards and PDF exports.
+
+- **Retrieval:** LanceDB semantic search with Cohere multilingual embeddings and source-aware answers.
+- **Application:** FastAPI, Streamlit and Pydantic-AI agents.
+- **LLMOps:** MLflow tracing, evaluation and prompt versioning.
+- **Delivery:** Docker Compose; also deployed to Azure App Service during development.
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-2493BF?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/FastAPI-347FAF?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/LanceDB-587FB8?style=flat-square" alt="LanceDB">
+  <img src="https://img.shields.io/badge/Cohere-2493BF?style=flat-square" alt="Cohere">
+  <img src="https://img.shields.io/badge/MLflow-347FAF?style=flat-square" alt="MLflow">
+  <img src="https://img.shields.io/badge/Docker-587FB8?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+</p>
+
+**Architecture & data flow**
+
+<p align="center">
+  <img src="./study-buddy-architecture.svg" alt="Study Buddy RAG architecture and data flow" width="100%">
+</p>
+
+<sub>Lecture content → multilingual embeddings → LanceDB retrieval → Pydantic-AI context assembly → grounded answer in the student application. MLflow records traces and evaluation data.</sub>
+
+---
+
+### 02 · Customer Churn MLOps
+<p align="center">
+  <img src="./fastapi-ml-serving-banner.svg" alt="Customer Churn MLOps project banner" width="100%">
 </p>
 
 **[FastAPI Docker ML Serving](https://github.com/erfantk25-lab/fastapi-docker-ml-serving)**
 
-<p><a href="https://github.com/erfantk25-lab/fastapi-docker-ml-serving/blob/main/src/churn/demo.html"><img src="https://img.shields.io/badge/DEMO%20UI-View%20source-42D9F5?style=for-the-badge&labelColor=071426" alt="View demo UI source"></a> <a href="https://github.com/erfantk25-lab/fastapi-docker-ml-serving/actions"><img src="https://img.shields.io/badge/CI-GitHub%20Actions-2088FF?style=for-the-badge&labelColor=071426" alt="GitHub Actions"></a></p>
-
 An end-to-end customer churn project focused on dependable model delivery, from data checks and model evaluation to a containerized prediction API.
 
 - **Data quality:** Pandera schema validation and statistical drift checks.
-- **Model lifecycle:** training, threshold evaluation, regression gate, and optional MLflow tracking.
-- **Serving & delivery:** FastAPI, Docker, artifact checksum verification, automated tests, and GitHub Actions CI/CD.
+- **Model lifecycle:** training, threshold evaluation, regression gate and optional MLflow tracking.
+- **Serving & delivery:** FastAPI, Docker, artifact checksum verification, automated tests and GitHub Actions CI/CD.
 
 <p align="center">
-  <a href="https://www.python.org/" title="Python"><img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" height="34"></a>
-  <a href="https://pandera.readthedocs.io/" title="Pandera"><img src="https://raw.githubusercontent.com/unionai-oss/pandera/main/docs/source/_static/pandera-favicon.png" alt="Pandera" height="34"></a>
-  <a href="https://scikit-learn.org/" title="scikit-learn"><img src="https://cdn.simpleicons.org/scikitlearn/F7931E" alt="scikit-learn" height="34"></a>
-  <a href="https://mlflow.org/" title="MLflow"><img src="https://cdn.simpleicons.org/mlflow/0194E2" alt="MLflow" height="34"></a>
-  <a href="https://fastapi.tiangolo.com/" title="FastAPI"><img src="https://cdn.simpleicons.org/fastapi/009688" alt="FastAPI" height="34"></a>
-  <a href="https://www.docker.com/" title="Docker"><img src="https://cdn.simpleicons.org/docker/2496ED" alt="Docker" height="34"></a>
-  <a href="https://github.com/features/actions" title="GitHub Actions"><img src="https://cdn.simpleicons.org/githubactions/2088FF" alt="GitHub Actions" height="34"></a>
+  <img src="https://img.shields.io/badge/Python-2493BF?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Pandera-347FAF?style=flat-square" alt="Pandera">
+  <img src="https://img.shields.io/badge/scikit--learn-587FB8?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+  <img src="https://img.shields.io/badge/MLflow-2493BF?style=flat-square" alt="MLflow">
+  <img src="https://img.shields.io/badge/FastAPI-347FAF?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Docker-587FB8?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+</p>
+
+<p>
+  <a href="https://github.com/erfantk25-lab/fastapi-docker-ml-serving/blob/main/src/churn/demo.html"><img src="https://img.shields.io/badge/DEMO%20UI-View%20source-2493BF?style=for-the-badge&labelColor=F4F7FC" alt="Demo UI source"></a>
+  <a href="https://github.com/erfantk25-lab/fastapi-docker-ml-serving/actions"><img src="https://img.shields.io/badge/CI-GitHub%20Actions-347FAF?style=for-the-badge&labelColor=F4F7FC" alt="GitHub Actions"></a>
 </p>
 
 **Architecture & data flow**
 
 <p align="center">
-  <img src="./customer-churn-architecture.svg" alt="Customer Churn MLOps architecture and data flow diagram" width="100%">
+  <img src="./customer-churn-architecture.svg" alt="Customer Churn MLOps architecture and data flow" width="100%">
 </p>
 
-**Flow:** Data is validated and checked for drift before training. Candidate models are evaluated against thresholds and a regression gate; approved artifacts are integrity-checked, packaged into Docker, and used by the FastAPI service. GitHub Actions automates the quality and delivery stages.
+<sub>Validated data → drift checks → model training and threshold evaluation → integrity-checked artifact → Dockerized FastAPI inference. GitHub Actions automates quality and delivery stages.</sub>
 
-### 02 · Study Buddy RAG
-<p align="center">
-  <img src="./study-buddy-banner.svg" alt="Study Buddy — RAG-powered study companion" width="100%">
-</p>
-
-**[Fullstack LLMOps Project](https://github.com/LAjoyan/Fullstack_LLMops_Project)** · *Collaborative team project*
-
-A full-stack Retrieval-Augmented Generation application that turns lecture transcriptions into an interactive study assistant for course questions, quizzes, flashcards, and PDF exports.
-
-- **Retrieval:** LanceDB semantic search with Cohere multilingual embeddings and source-aware answers.
-- **Application:** FastAPI, Streamlit, and Pydantic-AI agents.
-- **LLMOps:** MLflow tracing, evaluation, and prompt versioning.
-- **Delivery:** Docker Compose; also deployed to Azure App Service during development.
-
-<p align="center">
-  <a href="https://www.python.org/" title="Python"><img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" height="34"></a>
-  <a href="https://fastapi.tiangolo.com/" title="FastAPI"><img src="https://cdn.simpleicons.org/fastapi/009688" alt="FastAPI" height="34"></a>
-  <a href="https://streamlit.io/" title="Streamlit"><img src="https://cdn.simpleicons.org/streamlit/FF4B4B" alt="Streamlit" height="34"></a>
-  <a href="https://cohere.com/" title="Cohere"><img src="https://cohere.com/favicon.ico" alt="Cohere" width="34" height="34"></a>
-  <a href="https://mlflow.org/" title="MLflow"><img src="https://cdn.simpleicons.org/mlflow/0194E2" alt="MLflow" height="34"></a>
-  <a href="https://www.docker.com/" title="Docker"><img src="https://cdn.simpleicons.org/docker/2496ED" alt="Docker" height="34"></a>
-  <a href="https://azure.microsoft.com/" title="Microsoft Azure"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/azure/azure-original.svg" alt="Microsoft Azure" width="34" height="34"></a>
-  <a href="https://ai.pydantic.dev/" title="Pydantic AI"><img src="https://cdn.simpleicons.org/pydantic/E92063" alt="Pydantic AI" height="34"></a>
-</p>
-
-**Architecture & data flow**
-
-<p align="center">
-  <img src="./study-buddy-architecture.svg" alt="Study Buddy RAG architecture and data flow diagram" width="100%">
-</p>
-
-**Flow:** Lecture material is converted into multilingual embeddings and indexed in LanceDB. A student's question enters through Streamlit and the FastAPI application; the Pydantic AI agent retrieves relevant context from LanceDB and returns a grounded response. MLflow records traces and evaluation data. The project was also deployed to Azure App Service during development.
+---
 
 ### 03 · Taxi Prediction — Full Stack
 <p align="center">
-  <img src="./taxi-prediction-banner-v3.svg" alt="Taxi fare prediction full-stack application" width="100%">
+  <img src="./taxi-prediction-banner-v3.svg" alt="Taxi Prediction project banner" width="100%">
 </p>
 
-**[Taxi Prediction Full Stack](https://github.com/erfantk25-lab/taxi-prediction-fullstack-ERFAN)**
+**[Taxi Prediction Full Stack](https://github.com/erfantk25-lab/taxi-prediction-fullstack-ERFAN)** · <sub>INDIVIDUAL PROJECT</sub>
 
-An application combining a regression model, prediction API, and interactive map to estimate taxi fares from trip details.
+An application combining a regression model, prediction API and interactive map to estimate taxi fares from trip details.
 
 - **User experience:** Streamlit interface for trip inputs and predictions.
 - **Geospatial data:** OpenRouteService for route information and Folium for map display.
-- **Inference:** FastAPI serving a scikit-learn regression pipeline.
+- **Inference:** FastAPI serving a saved scikit-learn regression pipeline.
 - **Quality:** model comparison using RMSE and automated checks with GitHub Actions.
 
 <p align="center">
-  <a href="https://www.python.org/" title="Python"><img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" height="34"></a>
-  <a href="https://scikit-learn.org/" title="scikit-learn"><img src="https://cdn.simpleicons.org/scikitlearn/F7931E" alt="scikit-learn" height="34"></a>
-  <a href="https://fastapi.tiangolo.com/" title="FastAPI"><img src="https://cdn.simpleicons.org/fastapi/009688" alt="FastAPI" height="34"></a>
-  <a href="https://streamlit.io/" title="Streamlit"><img src="https://cdn.simpleicons.org/streamlit/FF4B4B" alt="Streamlit" height="34"></a>
-  <a href="https://openrouteservice.org/" title="OpenRouteService / OpenStreetMap"><img src="https://cdn.simpleicons.org/openstreetmap/7EBC6F" alt="OpenRouteService / OpenStreetMap" height="34"></a>
-  <a href="https://python-visualization.github.io/folium/" title="Folium / Leaflet"><img src="https://cdn.simpleicons.org/leaflet/199900" alt="Folium / Leaflet" height="34"></a>
-  <a href="https://github.com/features/actions" title="GitHub Actions"><img src="https://cdn.simpleicons.org/githubactions/2088FF" alt="GitHub Actions" height="34"></a>
+  <img src="https://img.shields.io/badge/Python-2493BF?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/scikit--learn-347FAF?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+  <img src="https://img.shields.io/badge/FastAPI-587FB8?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Streamlit-2493BF?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
+  <img src="https://img.shields.io/badge/Folium-347FAF?style=flat-square" alt="Folium">
 </p>
 
 **Architecture & data flow**
 
 <p align="center">
-  <img src="./taxi-prediction-architecture.svg" alt="Taxi Prediction architecture and data flow diagram" width="100%">
+  <img src="./taxi-prediction-architecture.svg" alt="Taxi Prediction architecture and data flow" width="100%">
 </p>
 
-**Flow:** The user enters trip details in Streamlit. OpenRouteService supplies route information; the frontend sends trip features to FastAPI, which runs inference with the saved scikit-learn pipeline. The predicted fare returns to Streamlit, while Folium displays the route.
+<sub>Trip inputs → OpenRouteService route data → feature preparation → FastAPI and scikit-learn inference → predicted fare returned to Streamlit, with the route displayed in Folium.</sub>
+
+---
 
 ### 04 · Edge Computing — Smart Grow
 <p align="center">
-  <img src="./edge-computing-banner.svg" alt="Smart Grow edge computing and IoT monitoring project" width="100%">
+  <img src="./edge-computing-banner.svg" alt="Smart Grow Edge Computing project banner" width="100%">
 </p>
 
-**[Edge Computing Project](https://github.com/erfantk25-lab/Edge-computing-project-)** · *Collaborative project*
+**[Edge Computing Project](https://github.com/erfantk25-lab/Edge-computing-project-)** · <sub>COLLABORATIVE PROJECT</sub>
 
-An edge-IoT system using a Raspberry Pi Pico W to monitor environmental conditions, trigger local alerts, and stream telemetry to a monitoring stack.
+An edge-IoT system using a Raspberry Pi Pico W to monitor environmental conditions, trigger local alerts and stream telemetry to a monitoring stack.
 
 - **Device:** sensor readings and local buzzer/LED alerts on threshold breaches.
-- **Messaging & storage:** MQTT with Mosquitto, a Python consumer, and TimescaleDB.
+- **Messaging & storage:** MQTT with Mosquitto, a Python consumer and TimescaleDB.
 - **Observability:** Grafana dashboards and Discord webhook alerts.
 - **Simulation:** Wokwi digital twin.
 
 <p align="center">
-  <a href="https://www.raspberrypi.com/" title="Raspberry Pi Pico W"><img src="https://cdn.simpleicons.org/raspberrypi/C51A4A" alt="Raspberry Pi Pico W" height="34"></a>
-  <a href="https://micropython.org/" title="MicroPython"><img src="https://cdn.simpleicons.org/python/3776AB" alt="MicroPython" height="34"></a>
-  <a href="https://mqtt.org/" title="MQTT"><img src="https://cdn.simpleicons.org/mqtt/660066" alt="MQTT" height="34"></a>
-  <a href="https://www.timescale.com/" title="TimescaleDB"><img src="https://cdn.simpleicons.org/timescale/FDB515" alt="TimescaleDB" height="34"></a>
-  <a href="https://grafana.com/" title="Grafana"><img src="https://cdn.simpleicons.org/grafana/F46800" alt="Grafana" height="34"></a>
+  <img src="https://img.shields.io/badge/Pico%20W-2493BF?style=flat-square" alt="Raspberry Pi Pico W">
+  <img src="https://img.shields.io/badge/MicroPython-347FAF?style=flat-square" alt="MicroPython">
+  <img src="https://img.shields.io/badge/MQTT-587FB8?style=flat-square&logo=mqtt&logoColor=white" alt="MQTT">
+  <img src="https://img.shields.io/badge/TimescaleDB-2493BF?style=flat-square" alt="TimescaleDB">
+  <img src="https://img.shields.io/badge/Grafana-347FAF?style=flat-square&logo=grafana&logoColor=white" alt="Grafana">
 </p>
 
 **Architecture & data flow**
 
 <p align="center">
-  <img src="./smart-grow-architecture.svg" alt="Smart Grow architecture and data flow diagram" width="100%">
+  <img src="./smart-grow-architecture.svg" alt="Smart Grow architecture and data flow" width="100%">
 </p>
 
-**Flow:** The Pico W reads environmental sensors and can trigger local buzzer/LED alerts when thresholds are exceeded. Telemetry is published over MQTT to Mosquitto, consumed by a Python service, and stored in TimescaleDB for Grafana dashboards. The consumer can also send alerts to Discord; Wokwi is used to simulate the device.
+<sub>Pico W sensors → local threshold alerts → MQTT / Mosquitto → Python consumer → TimescaleDB → Grafana dashboards and Discord notifications. Wokwi is used to simulate the device.</sub>
 
 ---
 
@@ -182,27 +193,21 @@ An edge-IoT system using a Raspberry Pi Pico W to monitor environmental conditio
 ## LIA 1 · Internship
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AVAILABLE-FROM%2008%20FEB%202027-42D9F5?style=for-the-badge&labelColor=071426" alt="Available from 8 February 2027">
+  <img src="https://img.shields.io/badge/AVAILABLE-08%20FEB%20%E2%80%93%2021%20MAY%202027-2493BF?style=for-the-badge&labelColor=F4F7FC" alt="Available for LIA 1 from 8 February to 21 May 2027">
 </p>
 
-I am looking for an **LIA 1 placement starting 8 February 2027**, preferably within **MLOps, ML Engineering, or a related field**.
+I am looking for an **LIA 1 placement from 8 February to 21 May 2027**, preferably within **MLOps, ML Engineering or a related field**.
 
-Based in **Stockholm, Sweden**, and open to on-site or hybrid opportunities. I am looking forward to learning from experienced engineers and contributing to practical, reliable software and ML systems.
+Based in **Stockholm, Sweden**, and open to on-site or hybrid opportunities. My experience is primarily academic and project-based; I distinguish individual work from collaborative team projects.
 
 ---
 
 ## Let's connect
 
 <p align="center">
-  <a href="mailto:erfan.tahmasbikondroodi@yh.nackademin.se">
-    <img src="https://img.shields.io/badge/Email-Contact%20me-42D9F5?style=for-the-badge&logo=gmail&logoColor=white&labelColor=071426" alt="Email">
-  </a>
-  <a href="https://www.linkedin.com/in/erfan-tahmasbikondroodi/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-42D9F5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=071426" alt="LinkedIn">
-  </a>
-  <a href="https://erfantk25-lab.github.io/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20website-42D9F5?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=071426" alt="Portfolio">
-  </a>
+  <a href="mailto:erfan.tahmasbikondroodi@yh.nackademin.se"><img src="https://img.shields.io/badge/EMAIL-Contact-2493BF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=F4F7FC" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/erfan-tahmasbikondroodi/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-347FAF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=F4F7FC" alt="LinkedIn"></a>
+  <a href="https://erfantk25-lab.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-Visit%20website-587FB8?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=F4F7FC" alt="Portfolio"></a>
 </p>
 
 <p align="center"><sub>BUILD WITH PURPOSE · AUTOMATE WITH CARE · IMPROVE CONTINUOUSLY</sub></p>
