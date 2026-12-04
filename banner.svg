@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1500" height="360" viewBox="0 0 1500 360" role="img" aria-labelledby="title desc">
-<title id="title">Erfan Tahmasebi — MLOps Engineering Portfolio</title>
-<desc id="desc">A light portfolio banner matching the website, with a typographic introduction and a four-step engineering workflow panel.</desc>
+<title id="title">Erfan Tahmasebi — MLOps Engineering</title>
+<desc id="desc">A light, modern portfolio banner with an MLOps engineering identity on the left and a laptop with an AI network, data and workflow panels on the right.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0" stop-color="#FCFEFF"/><stop offset=".54" stop-color="#F5FAFC"/><stop offset="1" stop-color="#EEF7FA"/>
@@ -8,73 +8,134 @@
   <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
     <stop offset="0" stop-color="#2493bf"/><stop offset=".58" stop-color="#347FAF"/><stop offset="1" stop-color="#587FB8"/>
   </linearGradient>
+  <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#163B60"/><stop offset="1" stop-color="#102B49"/>
+  </linearGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FFFFFF" stop-opacity=".96"/><stop offset="1" stop-color="#EAF5FB" stop-opacity=".91"/>
+  </linearGradient>
   <radialGradient id="glow">
-    <stop offset="0" stop-color="#5788E2" stop-opacity=".16"/><stop offset="1" stop-color="#5788E2" stop-opacity="0"/>
+    <stop offset="0" stop-color="#2493bf" stop-opacity=".19"/><stop offset="1" stop-color="#2493bf" stop-opacity="0"/>
   </radialGradient>
-  <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
-    <path d="M42 0H0V42" fill="none" stroke="#2493bf" stroke-opacity=".065" stroke-width="1"/>
-  </pattern>
-  <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
-    <feGaussianBlur in="SourceAlpha" stdDeviation="9"/><feOffset dy="5"/>
+  <filter id="shadow" x="-25%" y="-25%" width="150%" height="160%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="7"/><feOffset dy="4"/>
     <feComponentTransfer><feFuncA type="linear" slope=".10"/></feComponentTransfer>
     <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
   </filter>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+    <path d="M36 0H0V36" fill="none" stroke="#2493bf" stroke-opacity=".055" stroke-width="1"/>
+  </pattern>
 </defs>
+
 <rect width="1500" height="360" rx="26" fill="url(#bg)"/>
 <rect width="1500" height="360" rx="26" fill="url(#grid)"/>
-<ellipse cx="1340" cy="90" rx="300" ry="230" fill="url(#glow)"/>
-<g font-family="Inter, Segoe UI, Arial, sans-serif">
-  <text x="78" y="71" font-size="13" font-weight="750" letter-spacing="3" fill="#176782">MLOPS ENGINEERING  /  PORTFOLIO</text>
-  <text x="72" y="158" font-size="70" font-weight="760" letter-spacing="-2.5" fill="#172A42">Erfan</text>
-  <text x="265" y="158" font-size="70" font-weight="760" letter-spacing="-2.5" fill="#2493bf">Tahmasebi</text>
-  <path d="M80 184h74" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
-  <text x="80" y="224" font-size="22" font-weight="650" fill="#176782">MLOps Engineering Student · Nackademin</text>
-  <text x="80" y="258" font-size="17" fill="#49677D">Building reliable machine learning systems — from experiment to deployment.</text>
-  <g font-size="11.5" font-weight="700" letter-spacing="1.25" fill="#315D7A">
-    <text x="80" y="307">ML SERVING</text><circle cx="175" cy="303" r="2.5" fill="#2493bf"/>
-    <text x="190" y="307">DATA QUALITY</text><circle cx="305" cy="303" r="2.5" fill="#2493bf"/>
-    <text x="320" y="307">CI / CD</text><circle cx="382" cy="303" r="2.5" fill="#2493bf"/>
-    <text x="397" y="307">DOCKER</text>
-  </g>
-  <rect x="80" y="326" width="185" height="22" rx="11" fill="#E2F3EC" stroke="#B8DDCF"/>
-  <circle cx="94" cy="337" r="4" fill="#2493bf"/>
-  <text x="106" y="341" font-size="10" font-weight="750" letter-spacing="1" fill="#176B55">LIA 1  /  FEB–MAY 2027</text>
+<ellipse cx="1240" cy="142" rx="390" ry="260" fill="url(#glow)"/>
+
+<!-- Fine network lines -->
+<g fill="none" stroke="#2493bf" stroke-opacity=".17" stroke-width="1.3">
+  <path d="M0 26 74 68 142 30 205 78 276 35 338 74"/>
+  <path d="M1130 0 1192 42 1260 15 1331 61 1410 25 1500 73"/>
+  <path d="M1175 360 1245 315 1310 348 1374 300 1450 333 1500 310"/>
 </g>
+<g fill="#78BBD5" opacity=".55">
+  <circle cx="74" cy="68" r="3.5"/><circle cx="142" cy="30" r="3"/><circle cx="205" cy="78" r="3.5"/>
+  <circle cx="276" cy="35" r="3"/><circle cx="1192" cy="42" r="3.5"/><circle cx="1260" cy="15" r="3"/>
+  <circle cx="1331" cy="61" r="3.5"/><circle cx="1410" cy="25" r="3"/><circle cx="1310" cy="348" r="3"/>
+</g>
+
+<!-- Left-side identity -->
+<g font-family="Inter, Segoe UI, Arial, sans-serif">
+  <text x="78" y="66" font-size="12" font-weight="750" letter-spacing="3" fill="#176782">MLOPS ENGINEERING  /  PORTFOLIO</text>
+  <text x="73" y="151" font-size="67" font-weight="760" letter-spacing="-2.7" fill="#172A42">Erfan</text>
+  <text x="250" y="151" font-size="67" font-weight="760" letter-spacing="-2.7" fill="url(#accent)">Tahmasebi</text>
+  <path d="M80 177h70" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+  <text x="80" y="213" font-size="21" font-weight="650" fill="#315D7A">MLOps Engineering Student · Nackademin</text>
+  <text x="80" y="248" font-size="16.5" fill="#49677D">Building reliable ML systems — from experiment to deployment.</text>
+</g>
+
+<!-- Compact technology labels -->
+<g font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="750" letter-spacing="1.15">
+  <g transform="translate(80 278)">
+    <rect width="112" height="32" rx="7" fill="#FFFFFF" stroke="#DDE6F1"/>
+    <circle cx="16" cy="16" r="4" fill="#2493bf"/><text x="29" y="20" fill="#315D7A">PYTHON</text>
+  </g>
+  <g transform="translate(202 278)">
+    <rect width="112" height="32" rx="7" fill="#FFFFFF" stroke="#DDE6F1"/>
+    <circle cx="16" cy="16" r="4" fill="#347FAF"/><text x="29" y="20" fill="#315D7A">FASTAPI</text>
+  </g>
+  <g transform="translate(324 278)">
+    <rect width="112" height="32" rx="7" fill="#FFFFFF" stroke="#DDE6F1"/>
+    <circle cx="16" cy="16" r="4" fill="#587FB8"/><text x="29" y="20" fill="#315D7A">DOCKER</text>
+  </g>
+  <g transform="translate(446 278)">
+    <rect width="112" height="32" rx="7" fill="#FFFFFF" stroke="#DDE6F1"/>
+    <circle cx="16" cy="16" r="4" fill="#2493bf"/><text x="29" y="20" fill="#315D7A">MLFLOW</text>
+  </g>
+  <g transform="translate(568 278)">
+    <rect width="112" height="32" rx="7" fill="#FFFFFF" stroke="#DDE6F1"/>
+    <circle cx="16" cy="16" r="4" fill="#347FAF"/><text x="29" y="20" fill="#315D7A">CI / CD</text>
+  </g>
+</g>
+
+<!-- Right-side visual: floating data panels -->
 <g filter="url(#shadow)">
-  <rect x="850" y="31" width="580" height="298" rx="17" fill="#FFFFFF" stroke="#DDE6F1" stroke-width="1.5"/>
-  <path d="M868 32h110" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
+  <rect x="1112" y="32" width="164" height="90" rx="13" fill="url(#glass)" stroke="#C9E0EC"/>
+  <rect x="1292" y="105" width="155" height="82" rx="13" fill="url(#glass)" stroke="#C9E0EC"/>
+  <rect x="890" y="165" width="145" height="82" rx="13" fill="url(#glass)" stroke="#C9E0EC"/>
 </g>
 <g font-family="Inter, Segoe UI, Arial, sans-serif">
-  <text x="884" y="66" font-size="10.5" font-weight="750" letter-spacing="2" fill="#2493bf">ENGINEERING WORKFLOW</text>
-  <text x="1396" y="66" text-anchor="end" font-size="9.5" font-weight="700" letter-spacing="1.5" fill="#63788F">SYSTEM MAP</text>
-  <text x="884" y="99" font-size="21" font-weight="750" fill="#172A42">From validated data</text>
-  <text x="884" y="125" font-size="21" font-weight="750" fill="#172A42">to reliable inference.</text>
-  <path d="M906 148v145" stroke="#D5E4F0" stroke-width="2"/>
-  <g>
-    <circle cx="906" cy="158" r="12" fill="#EFF6FA" stroke="#BBDCEB"/>
-    <text x="906" y="162" text-anchor="middle" font-size="10" font-weight="750" fill="#2493bf">01</text>
-    <text x="930" y="155" font-size="13" font-weight="750" fill="#172A42">Data quality</text>
-    <text x="930" y="171" font-size="10.5" fill="#63788F">Pandera · schema &amp; drift checks</text>
+  <text x="1128" y="53" font-size="9" font-weight="750" letter-spacing="1.2" fill="#176782">MODEL METRICS</text>
+  <path d="M1131 104V87h17V78h17V84h17V69h17V60h17" fill="none" stroke="url(#accent)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M1131 106h120" stroke="#D8E8F0"/>
+  <g fill="#78BBD5"><rect x="1135" y="91" width="9" height="13" rx="2"/><rect x="1152" y="83" width="9" height="21" rx="2"/><rect x="1169" y="87" width="9" height="17" rx="2"/><rect x="1186" y="75" width="9" height="29" rx="2"/><rect x="1203" y="64" width="9" height="40" rx="2"/></g>
+
+  <text x="1308" y="128" font-size="9" font-weight="750" letter-spacing="1.1" fill="#176782">DATA LAYER</text>
+  <g transform="translate(1310 140)" fill="none" stroke="#2493bf" stroke-width="2">
+    <ellipse cx="20" cy="5" rx="18" ry="6" fill="#D9F0F7"/>
+    <path d="M2 5v27c0 8 36 8 36 0V5M2 17c0 8 36 8 36 0M2 28c0 8 36 8 36 0"/>
   </g>
-  <g>
-    <circle cx="906" cy="199" r="12" fill="#EFF6FA" stroke="#BBDCEB"/>
-    <text x="906" y="203" text-anchor="middle" font-size="10" font-weight="750" fill="#2493bf">02</text>
-    <text x="930" y="196" font-size="13" font-weight="750" fill="#172A42">Model lifecycle</text>
-    <text x="930" y="212" font-size="10.5" fill="#63788F">scikit-learn · MLflow · evaluation</text>
+  <text x="1363" y="160" font-size="11" font-weight="650" fill="#315D7A">Pipelines</text>
+
+  <text x="906" y="187" font-size="9" font-weight="750" letter-spacing="1.1" fill="#176782">AUTOMATION</text>
+  <g fill="none" stroke="#347FAF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="910" y="201" width="25" height="16" rx="4"/><rect x="970" y="201" width="25" height="16" rx="4"/>
+    <path d="M935 209h35m-7-5 7 5-7 5"/>
+    <path d="M922 217v12h60v-12"/>
   </g>
-  <g>
-    <circle cx="906" cy="240" r="12" fill="#EFF6FA" stroke="#BBDCEB"/>
-    <text x="906" y="244" text-anchor="middle" font-size="10" font-weight="750" fill="#2493bf">03</text>
-    <text x="930" y="237" font-size="13" font-weight="750" fill="#172A42">Inference API</text>
-    <text x="930" y="253" font-size="10.5" fill="#63788F">FastAPI · Pydantic · model integrity</text>
-  </g>
-  <g>
-    <circle cx="906" cy="281" r="12" fill="#EFF6FA" stroke="#BBDCEB"/>
-    <text x="906" y="285" text-anchor="middle" font-size="10" font-weight="750" fill="#2493bf">04</text>
-    <text x="930" y="278" font-size="13" font-weight="750" fill="#172A42">Container delivery</text>
-    <text x="930" y="294" font-size="10.5" fill="#63788F">Docker · GitHub Actions · GHCR</text>
-  </g>
-  <text x="1395" y="310" text-anchor="end" font-size="9" letter-spacing="1.1" fill="#7B8DA0">DESIGN  /  BUILD  /  SHIP</text>
+  <circle cx="922" cy="209" r="3" fill="#2493bf"/><circle cx="982" cy="209" r="3" fill="#587FB8"/>
+  <text x="907" y="239" font-size="8.5" fill="#63788F">BUILD  →  TEST  →  SHIP</text>
 </g>
+
+<!-- Laptop with a glowing AI/network visualization -->
+<g filter="url(#shadow)">
+  <path d="M1065 113Q1065 101 1078 98L1318 98Q1331 98 1331 112L1320 258H1074Z" fill="#FFFFFF" stroke="#AFCBD9" stroke-width="2"/>
+  <path d="M1079 111Q1079 107 1085 107H1310Q1317 107 1317 114L1307 243H1088Z" fill="url(#screen)"/>
+  <path d="M1056 258H1341L1361 276Q1364 282 1350 284H1047Q1034 282 1039 276Z" fill="#D8E8F0" stroke="#AFCBD9" stroke-width="1.5"/>
+  <path d="M1159 263h78l-7 9h-64Z" fill="#B3C9D8"/>
+</g>
+<!-- Screen nodes and paths -->
+<g fill="none" stroke="#62D4E7" stroke-width="1.8" stroke-linecap="round" opacity=".95">
+  <path d="M1155 172 1191 144 1223 164 1260 133 1290 159"/>
+  <path d="M1155 172 1171 205 1210 215 1241 190 1280 207"/>
+  <path d="M1191 144 1171 205M1223 164 1210 215M1260 133 1241 190M1290 159 1280 207"/>
+  <path d="M1224 164 1224 185M1210 215 1210 225"/>
+</g>
+<g fill="#B9F6FF" stroke="#43BFD5" stroke-width="1.2">
+  <circle cx="1155" cy="172" r="5"/><circle cx="1191" cy="144" r="5"/><circle cx="1223" cy="164" r="6"/>
+  <circle cx="1260" cy="133" r="5"/><circle cx="1290" cy="159" r="5"/><circle cx="1171" cy="205" r="5"/>
+  <circle cx="1210" cy="215" r="5"/><circle cx="1241" cy="190" r="5"/><circle cx="1280" cy="207" r="5"/>
+</g>
+<g font-family="Inter, Segoe UI, Arial, sans-serif" text-anchor="middle">
+  <text x="1200" y="121" font-size="8.5" font-weight="750" letter-spacing="1.8" fill="#A8D9EE">INTELLIGENT SYSTEMS</text>
+  <text x="1200" y="235" font-size="9" letter-spacing="1.3" fill="#A8D9EE">DATA  ·  MODELS  ·  DELIVERY</text>
+</g>
+
+<!-- Orbit paths tie the cards and laptop together -->
+<g fill="none" stroke="url(#accent)" stroke-width="1.5" stroke-dasharray="4 7" opacity=".58">
+  <path d="M1035 208Q1050 165 1065 150"/>
+  <path d="M1277 90Q1300 77 1336 103"/>
+  <path d="M1318 260Q1400 240 1440 202"/>
+</g>
+
 <rect x="24" y="24" width="1452" height="312" rx="25" fill="none" stroke="#DDE6F1" stroke-width="1.5"/>
 </svg>
