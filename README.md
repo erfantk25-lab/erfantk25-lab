@@ -1,5 +1,5 @@
 <p align="center">
-  <strong><a href="https://erfantk25-lab.github.io/">Portfolio</a> · <a href="https://github.com/erfantk25-lab/taxi-prediction-fullstack-ERFAN">Individual project: Taxi Prediction</a> · <a href="https://github.com/LeoLindqvist123/ci-cd-pipeline/pulls?q=is%3Apr+is%3Amerged+author%3Aerfantk25-lab">My 5 merged CI/CD PRs</a></strong>
+  <img src="https://raw.githubusercontent.com/erfantk25-lab/erfantk25-lab/main/profile-hero-orbit.svg?v=20261204-portfolio" alt="Erfan Tahmasebi — MLOps Engineering Portfolio" width="100%">
 </p>
 
 <p align="center">
@@ -7,22 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/erfantk25-lab/erfantk25-lab/main/profile-hero-orbit.svg?v=20261204-portfolio" alt="Erfan Tahmasebi — MLOps Engineering Portfolio" width="100%">
-</p>
-
-<p align="center">
-  <strong>MLOps Engineering Student · Nackademin · Stockholm, Sweden</strong><br>
-  Building reliable ML systems through data quality, model delivery and automation.
-</p>
-
-<p align="center">
-  <a href="https://erfantk25-lab.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-Visit%20website-2493BF?style=for-the-badge&labelColor=F4F7FC" alt="Portfolio website"></a>
-  <a href="https://www.linkedin.com/in/erfan-tahmasbikondroodi/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-347FAF?style=for-the-badge&logo=linkedin&logoColor=FFFFFF&labelColor=F4F7FC" alt="LinkedIn"></a>
-  <a href="mailto:erfan.tahmasbikondroodi@yh.nackademin.se"><img src="https://img.shields.io/badge/EMAIL-Contact-587FB8?style=for-the-badge&logo=gmail&logoColor=FFFFFF&labelColor=F4F7FC" alt="Email"></a>
-</p>
-
-<p align="center">
-  <sub>PYTHON&nbsp; · &nbsp;MACHINE LEARNING&nbsp; · &nbsp;FASTAPI&nbsp; · &nbsp;DOCKER&nbsp; · &nbsp;CI/CD&nbsp; · &nbsp;MLFLOW</sub>
+  <strong><a href="https://erfantk25-lab.github.io/">Portfolio</a> · <a href="https://github.com/erfantk25-lab/taxi-prediction-fullstack-ERFAN">Taxi Prediction</a> · <a href="https://github.com/LeoLindqvist123/ci-cd-pipeline/pulls?q=is%3Apr+is%3Amerged+author%3Aerfantk25-lab">5 merged CI/CD PRs</a></strong>
 </p>
 
 ---
