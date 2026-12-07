@@ -1,4 +1,8 @@
 <p align="center">
+  <strong><a href="https://erfantk25-lab.github.io/">Portfolio</a> · <a href="https://github.com/erfantk25-lab/taxi-prediction-fullstack-ERFAN">Individual project: Taxi Prediction</a> · <a href="https://github.com/LeoLindqvist123/ci-cd-pipeline/pulls?q=is%3Apr+is%3Amerged+author%3Aerfantk25-lab">My 5 merged CI/CD PRs</a></strong>
+</p>
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/erfantk25-lab/erfantk25-lab/main/profile-hero-orbit.svg?v=20261204-portfolio" alt="Erfan Tahmasebi — MLOps Engineering Portfolio" width="100%">
 </p>
 
