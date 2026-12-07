@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <strong>Seeking LIA 1 · 8 February–21 May 2027 · Stockholm</strong>
+</p>
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/erfantk25-lab/erfantk25-lab/main/profile-hero-orbit.svg?v=20261204-portfolio" alt="Erfan Tahmasebi — MLOps Engineering Portfolio" width="100%">
 </p>
 
@@ -20,6 +24,14 @@
 <p align="center">
   <sub>PYTHON&nbsp; · &nbsp;MACHINE LEARNING&nbsp; · &nbsp;FASTAPI&nbsp; · &nbsp;DOCKER&nbsp; · &nbsp;CI/CD&nbsp; · &nbsp;MLFLOW</sub>
 </p>
+
+---
+
+## Start here
+
+- **Built independently:** [Taxi Prediction](https://github.com/erfantk25-lab/taxi-prediction-fullstack-ERFAN) connects a scikit-learn model, a FastAPI service and an interactive Streamlit map.
+- **Contributed in a team:** Five merged CI/CD PRs, including [Docker packaging and smoke tests](https://github.com/LeoLindqvist123/ci-cd-pipeline/pull/36) and [statistical data-drift checks](https://github.com/LeoLindqvist123/ci-cd-pipeline/pull/39).
+- **Practised deployment independently:** [Kubernetes coursework](https://github.com/erfantk25-lab/fastapi-docker-ml-serving/tree/main/k8s) documents how I deployed and checked the inference service in a learning environment.
 
 ---
 
