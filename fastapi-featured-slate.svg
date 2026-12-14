@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="284" viewBox="0 0 1440 284" role="img" aria-labelledby="title description">
+<title id="title">Featured project: FastAPI Docker ML Serving</title>
+<desc id="description">An inference API with Docker packaging and automated delivery. The diagram shows validation, inference and delivery.</desc>
+<defs><linearGradient id="tint" x2="1" y2="1"><stop stop-color="#EDF2F9"/><stop offset="1" stop-color="#D6E4F4"/></linearGradient><clipPath id="card"><rect width="1440" height="284" rx="20"/></clipPath></defs>
+<g clip-path="url(#card)">
+ <rect width="1440" height="284" fill="url(#tint)"/>
+ <rect width="14" height="284" fill="#395A86"/>
+ <path d="M903 0h537v284H875z" fill="#395A86"/>
+ <path d="M935 40h461m-461 204h461" stroke="#E3EEFC" stroke-opacity=".28"/>
+ <g font-family="DejaVu Sans, Arial, sans-serif">
+  <text x="54" y="65" font-size="26" font-weight="700" letter-spacing="3.5" fill="#395A86">01 / FEATURED PROJECT</text>
+  <text x="54" y="145" font-size="63" font-weight="700" letter-spacing="-2.5" fill="#142743">FastAPI Docker</text>
+  <text x="54" y="210" font-size="63" font-weight="700" letter-spacing="-2.5" fill="#142743">ML Serving</text>
+  <text x="56" y="258" font-size="27" fill="#35557D">Model delivery · FastAPI · Docker · CI/CD</text>
+  <g fill="#F5F9FF" font-size="24" font-weight="700">
+   <text x="1008" y="85">Validate inputs</text><text x="1008" y="151">Serve predictions</text><text x="1008" y="217">Build &amp; test</text>
+  </g>
+ </g>
+ <path d="M966 77v132" stroke="#A8C6E9" stroke-width="3" stroke-dasharray="4 7"/>
+ <g fill="#395A86" stroke="#E9F3FF" stroke-width="2.4">
+  <circle cx="966" cy="77" r="13"/><circle cx="966" cy="143" r="13"/><circle cx="966" cy="209" r="13"/>
+ </g>
+ <path d="m961 77 3 3 7-7m-10 70 3 3 7-7m-10 70 3 3 7-7" fill="none" stroke="#E9F3FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>

@@ -7,8 +7,43 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://erfantk25-lab.github.io/">Portfolio</a> · <a href="https://github.com/erfantk25-lab/taxi-prediction-fullstack-ERFAN">Taxi Prediction</a> · <a href="https://github.com/LeoLindqvist123/ci-cd-pipeline/pulls?q=is%3Apr+is%3Amerged+author%3Aerfantk25-lab">5 merged CI/CD PRs</a></strong>
+  <strong><a href="https://erfantk25-lab.github.io/">Portfolio</a> · <a href="#featured-project">Featured project</a> · <a href="https://github.com/erfantk25-lab/taxi-prediction-fullstack-ERFAN">Taxi Prediction</a> · <a href="https://github.com/LeoLindqvist123/ci-cd-pipeline/pulls?q=is%3Apr+is%3Amerged+author%3Aerfantk25-lab">5 merged CI/CD PRs</a></strong>
 </p>
+
+---
+
+## Featured project
+
+### FastAPI Docker ML Serving
+<p align="center">
+  <img src="./fastapi-featured-slate.svg?v=1" alt="Customer Churn MLOps — model delivery and FastAPI serving" width="100%">
+</p>
+
+**[View project](https://github.com/erfantk25-lab/fastapi-docker-ml-serving)** · [My contribution](https://github.com/erfantk25-lab/fastapi-docker-ml-serving#my-contribution-at-a-glance)
+
+An educational engineering repository documenting a customer-churn ML delivery pipeline: schema and drift checks, model training and evaluation, artifact lineage and integrity, FastAPI inference, Docker packaging and CI/CD.
+
+- **Data quality:** Pandera schema validation and statistical drift checks.
+- **Model lifecycle:** training, threshold evaluation, regression gate and MLflow tracking.
+- **Serving:** FastAPI inference with artifact checksum verification.
+- **Delivery:** Docker, automated tests, GitHub Actions and container publishing workflow.
+- **Individual scope:** the underlying churn exercise was collaborative; the Kubernetes deployment mini-project documented in this repository was completed individually.
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Pandera-395A86?style=flat-square" alt="Pandera">
+  <img src="https://img.shields.io/badge/MLflow-49658F?style=flat-square" alt="MLflow">
+  <img src="https://img.shields.io/badge/FastAPI-526F9B?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Docker-395A86?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Kubernetes-49658F?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes">
+  <img src="https://img.shields.io/badge/GitHub%20Actions-526F9B?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+</p>
+
+<p align="center">
+  <a href="https://github.com/erfantk25-lab/fastapi-docker-ml-serving/blob/main/src/churn/demo.html"><img src="https://img.shields.io/badge/DEMO%20UI-View%20source-395A86?style=for-the-badge&labelColor=F4F7FC" alt="Demo UI source"></a>
+  <a href="https://github.com/erfantk25-lab/fastapi-docker-ml-serving/actions"><img src="https://img.shields.io/badge/CI-Run%20history-49658F?style=for-the-badge&labelColor=F4F7FC" alt="CI run history"></a>
+</p>
+
+[Architecture & data flow](https://github.com/erfantk25-lab/erfantk25-lab/blob/main/customer-churn-architecture.svg) · [Repository README](https://github.com/erfantk25-lab/fastapi-docker-ml-serving#readme)
 
 ---
 
@@ -73,41 +108,6 @@ An end-to-end application that estimates taxi fares from trip details by combini
 [README and architecture](https://github.com/erfantk25-lab/taxi-prediction-fullstack-ERFAN#architecture) · [GitHub Actions](https://github.com/erfantk25-lab/taxi-prediction-fullstack-ERFAN/actions)
 
 **Engineering highlights:** model comparison using RMSE, a saved preprocessing-and-regression pipeline, a separate API process, and automated training/API checks.
-
----
-
-## MLOps engineering case study
-
-### Customer Churn — Model Delivery
-<p align="center">
-  <img src="./fastapi-ml-serving-banner.svg?v=395a86" alt="Customer Churn MLOps — model delivery and FastAPI serving" width="100%">
-</p>
-
-**[FastAPI Docker ML Serving](https://github.com/erfantk25-lab/fastapi-docker-ml-serving)**
-
-An educational engineering repository documenting a customer-churn ML delivery pipeline: schema and drift checks, model training and evaluation, artifact lineage and integrity, FastAPI inference, Docker packaging and CI/CD.
-
-- **Data quality:** Pandera schema validation and statistical drift checks.
-- **Model lifecycle:** training, threshold evaluation, regression gate and MLflow tracking.
-- **Serving:** FastAPI inference with artifact checksum verification.
-- **Delivery:** Docker, automated tests, GitHub Actions and container publishing workflow.
-- **Individual scope:** the underlying churn exercise was collaborative; the Kubernetes deployment mini-project documented in this repository was completed individually.
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Pandera-395A86?style=flat-square" alt="Pandera">
-  <img src="https://img.shields.io/badge/MLflow-49658F?style=flat-square" alt="MLflow">
-  <img src="https://img.shields.io/badge/FastAPI-526F9B?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/Docker-395A86?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/Kubernetes-49658F?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes">
-  <img src="https://img.shields.io/badge/GitHub%20Actions-526F9B?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
-</p>
-
-<p align="center">
-  <a href="https://github.com/erfantk25-lab/fastapi-docker-ml-serving/blob/main/src/churn/demo.html"><img src="https://img.shields.io/badge/DEMO%20UI-View%20source-395A86?style=for-the-badge&labelColor=F4F7FC" alt="Demo UI source"></a>
-  <a href="https://github.com/erfantk25-lab/fastapi-docker-ml-serving/actions"><img src="https://img.shields.io/badge/CI-Run%20history-49658F?style=for-the-badge&labelColor=F4F7FC" alt="CI run history"></a>
-</p>
-
-[Architecture & data flow](https://github.com/erfantk25-lab/erfantk25-lab/blob/main/customer-churn-architecture.svg) · [Repository README](https://github.com/erfantk25-lab/fastapi-docker-ml-serving#readme)
 
 ---
 
