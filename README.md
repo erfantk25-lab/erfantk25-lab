@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/erfantk25-lab/erfantk25-lab/main/profile-hero-orbit.svg?v=20261204-portfolio" alt="Erfan Tahmasebi — MLOps Engineering Portfolio" width="100%">
+  <img src="https://raw.githubusercontent.com/erfantk25-lab/erfantk25-lab/main/profile-hero-orbit.svg?v=395a86" alt="Erfan Tahmasebi — MLOps Engineering Portfolio" width="100%">
 </p>
 
 <p align="center">
@@ -47,7 +47,7 @@ My experience is primarily academic and project-based. I distinguish individual 
 
 ### Taxi Prediction — Full Stack
 <p align="center">
-  <img src="./taxi-prediction-banner-v3.svg" alt="Taxi Prediction — individual full-stack machine learning project" width="100%">
+  <img src="./taxi-prediction-banner-v3.svg?v=395a86" alt="Taxi Prediction — individual full-stack machine learning project" width="100%">
 </p>
 
 **[Open repository](https://github.com/erfantk25-lab/taxi-prediction-fullstack-ERFAN)** · <sub>INDIVIDUAL PROJECT</sub>
@@ -63,11 +63,11 @@ An end-to-end application that estimates taxi fares from trip details by combini
 | Folium | Interactive route visualization |
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-2493BF?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/scikit--learn-347FAF?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
-  <img src="https://img.shields.io/badge/FastAPI-587FB8?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/Streamlit-2493BF?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
-  <img src="https://img.shields.io/badge/Folium-347FAF?style=flat-square" alt="Folium">
+  <img src="https://img.shields.io/badge/Python-395A86?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/scikit--learn-49658F?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+  <img src="https://img.shields.io/badge/FastAPI-526F9B?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Streamlit-395A86?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
+  <img src="https://img.shields.io/badge/Folium-49658F?style=flat-square" alt="Folium">
 </p>
 
 [README and architecture](https://github.com/erfantk25-lab/taxi-prediction-fullstack-ERFAN#architecture) · [GitHub Actions](https://github.com/erfantk25-lab/taxi-prediction-fullstack-ERFAN/actions)
@@ -80,7 +80,7 @@ An end-to-end application that estimates taxi fares from trip details by combini
 
 ### Customer Churn — Model Delivery
 <p align="center">
-  <img src="./fastapi-ml-serving-banner.svg" alt="Customer Churn MLOps — model delivery and FastAPI serving" width="100%">
+  <img src="./fastapi-ml-serving-banner.svg?v=395a86" alt="Customer Churn MLOps — model delivery and FastAPI serving" width="100%">
 </p>
 
 **[FastAPI Docker ML Serving](https://github.com/erfantk25-lab/fastapi-docker-ml-serving)**
@@ -94,17 +94,17 @@ An educational engineering repository documenting a customer-churn ML delivery p
 - **Individual scope:** the underlying churn exercise was collaborative; the Kubernetes deployment mini-project documented in this repository was completed individually.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Pandera-2493BF?style=flat-square" alt="Pandera">
-  <img src="https://img.shields.io/badge/MLflow-347FAF?style=flat-square" alt="MLflow">
-  <img src="https://img.shields.io/badge/FastAPI-587FB8?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/Docker-2493BF?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/Kubernetes-347FAF?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes">
-  <img src="https://img.shields.io/badge/GitHub%20Actions-587FB8?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/Pandera-395A86?style=flat-square" alt="Pandera">
+  <img src="https://img.shields.io/badge/MLflow-49658F?style=flat-square" alt="MLflow">
+  <img src="https://img.shields.io/badge/FastAPI-526F9B?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Docker-395A86?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Kubernetes-49658F?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes">
+  <img src="https://img.shields.io/badge/GitHub%20Actions-526F9B?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
 </p>
 
 <p align="center">
-  <a href="https://github.com/erfantk25-lab/fastapi-docker-ml-serving/blob/main/src/churn/demo.html"><img src="https://img.shields.io/badge/DEMO%20UI-View%20source-2493BF?style=for-the-badge&labelColor=F4F7FC" alt="Demo UI source"></a>
-  <a href="https://github.com/erfantk25-lab/fastapi-docker-ml-serving/actions"><img src="https://img.shields.io/badge/CI-Run%20history-347FAF?style=for-the-badge&labelColor=F4F7FC" alt="CI run history"></a>
+  <a href="https://github.com/erfantk25-lab/fastapi-docker-ml-serving/blob/main/src/churn/demo.html"><img src="https://img.shields.io/badge/DEMO%20UI-View%20source-395A86?style=for-the-badge&labelColor=F4F7FC" alt="Demo UI source"></a>
+  <a href="https://github.com/erfantk25-lab/fastapi-docker-ml-serving/actions"><img src="https://img.shields.io/badge/CI-Run%20history-49658F?style=for-the-badge&labelColor=F4F7FC" alt="CI run history"></a>
 </p>
 
 [Architecture & data flow](https://github.com/erfantk25-lab/erfantk25-lab/blob/main/customer-churn-architecture.svg) · [Repository README](https://github.com/erfantk25-lab/fastapi-docker-ml-serving#readme)
@@ -117,7 +117,7 @@ An educational engineering repository documenting a customer-churn ML delivery p
 
 ### Study Buddy RAG
 <p align="center">
-  <img src="./study-buddy-banner.svg" alt="Study Buddy RAG collaborative project" width="100%">
+  <img src="./study-buddy-banner.svg?v=395a86" alt="Study Buddy RAG collaborative project" width="100%">
 </p>
 
 **[Fullstack LLMOps Project](https://github.com/LAjoyan/Fullstack_LLMops_Project)** · <sub>COLLABORATIVE TEAM PROJECT</sub>
@@ -133,7 +133,7 @@ A full-stack Retrieval-Augmented Generation study assistant that uses lecture ma
 
 ### Smart Grow — Edge Computing
 <p align="center">
-  <img src="./edge-computing-banner.svg" alt="Smart Grow collaborative edge computing and IoT project" width="100%">
+  <img src="./edge-computing-banner.svg?v=395a86" alt="Smart Grow collaborative edge computing and IoT project" width="100%">
 </p>
 
 **[Edge Computing Project](https://github.com/erfantk25-lab/Edge-computing-project-)** · <sub>COLLABORATIVE TEAM PROJECT</sub>
@@ -163,7 +163,7 @@ An edge-IoT environmental monitoring system using a Raspberry Pi Pico W, local a
 ## LIA 1 · Internship
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AVAILABLE-08%20FEB%20%E2%80%93%2021%20MAY%202027-2493BF?style=for-the-badge&labelColor=F4F7FC" alt="Available for LIA 1 from 8 February to 21 May 2027">
+  <img src="https://img.shields.io/badge/AVAILABLE-08%20FEB%20%E2%80%93%2021%20MAY%202027-395A86?style=for-the-badge&labelColor=F4F7FC" alt="Available for LIA 1 from 8 February to 21 May 2027">
 </p>
 
 I am looking for an **LIA 1 placement from 8 February to 21 May 2027**, preferably within **MLOps, ML Engineering or AI infrastructure**.
@@ -175,9 +175,9 @@ Based in **Stockholm, Sweden**, and open to on-site or hybrid opportunities. I a
 ## Let's connect
 
 <p align="center">
-  <a href="mailto:erfan.tahmasbikondroodi@yh.nackademin.se"><img src="https://img.shields.io/badge/EMAIL-Contact-2493BF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=F4F7FC" alt="Email"></a>
-  <a href="https://www.linkedin.com/in/erfan-tahmasbikondroodi/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-347FAF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=F4F7FC" alt="LinkedIn"></a>
-  <a href="https://erfantk25-lab.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-Visit%20website-587FB8?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=F4F7FC" alt="Portfolio"></a>
+  <a href="mailto:erfan.tahmasbikondroodi@yh.nackademin.se"><img src="https://img.shields.io/badge/EMAIL-Contact-395A86?style=for-the-badge&logo=gmail&logoColor=white&labelColor=F4F7FC" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/erfan-tahmasbikondroodi/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-49658F?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=F4F7FC" alt="LinkedIn"></a>
+  <a href="https://erfantk25-lab.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-Visit%20website-526F9B?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=F4F7FC" alt="Portfolio"></a>
 </p>
 
 <p align="center"><sub>BUILD WITH PURPOSE · AUTOMATE WITH CARE · IMPROVE CONTINUOUSLY</sub></p>
