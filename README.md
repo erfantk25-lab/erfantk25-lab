@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/erfantk25-lab/erfantk25-lab/main/profile-banner-lia-395a86.svg?v=1" alt="Machine Learning &amp; MLOps — Söker LIA våren 2027" width="100%">
+  <img src="https://raw.githubusercontent.com/erfantk25-lab/erfantk25-lab/main/profile-banner-pipeline.svg?v=1" alt="Erfan Tahmasebi — MLOps Engineering Student, seeking LIA in spring 2027" width="100%">
 </p>
 
 <p align="center">
