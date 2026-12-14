@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1584" height="396" viewBox="0 0 1584 396">
+<title>Machine Learning &amp; MLOps</title>
+<defs>
+  <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FCFEFF"/>
+    <stop offset=".56" stop-color="#F6F8FC"/>
+    <stop offset="1" stop-color="#EAF0F8"/>
+  </linearGradient>
+  <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#172A42"/>
+    <stop offset="1" stop-color="#315D7A"/>
+  </linearGradient>
+  <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#395A86"/>
+    <stop offset=".58" stop-color="#526E99"/>
+    <stop offset="1" stop-color="#7792BA"/>
+  </linearGradient>
+  <linearGradient id="pale" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#E4F4FA"/>
+    <stop offset="1" stop-color="#E9EDFA"/>
+  </linearGradient>
+  <radialGradient id="halo">
+    <stop offset="0" stop-color="#A9BFDD" stop-opacity=".24"/>
+    <stop offset="1" stop-color="#A9BFDD" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="microgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M24 0H0V24" fill="none" stroke="#395A86" stroke-opacity=".045" stroke-width="1"/>
+  </pattern>
+  <filter id="soft" x="-35%" y="-35%" width="170%" height="170%">
+    <feGaussianBlur stdDeviation="10"/>
+  </filter>
+</defs>
+<rect width="1584" height="396" fill="url(#paper)"/><rect width="1584" height="396" fill="url(#microgrid)"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#10223E">
+<rect x="510" y="115" width="115" height="6" rx="3" fill="#395A86"/>
+<text x="510" y="187" font-size="46" font-weight="700" letter-spacing="-1.7">Machine Learning &amp; MLOps</text>
+<text x="510" y="248" font-size="43" letter-spacing="-.8">Söker LIA våren 2027</text></g>
+<g transform="translate(658 64) scale(.60 .64)"><!-- Abstract connected-systems sphere: no device mockup or rectangular cards -->
+<ellipse cx="1130" cy="180" rx="315" ry="192" fill="url(#halo)"/>
+<g fill="none" stroke-linecap="round">
+  <ellipse cx="1134" cy="180" rx="230" ry="137" stroke="#395A86" stroke-opacity=".25" stroke-width="1.5"/>
+  <ellipse cx="1134" cy="180" rx="230" ry="72" stroke="#526E99" stroke-opacity=".26" stroke-width="1.3"/>
+  <ellipse cx="1134" cy="180" rx="78" ry="137" stroke="#7792BA" stroke-opacity=".28" stroke-width="1.4"/>
+  <ellipse cx="1134" cy="180" rx="155" ry="137" transform="rotate(58 1134 180)" stroke="#395A86" stroke-opacity=".22" stroke-width="1.2"/>
+  <ellipse cx="1134" cy="180" rx="155" ry="137" transform="rotate(-58 1134 180)" stroke="#7792BA" stroke-opacity=".22" stroke-width="1.2"/>
+  <path d="M914 94Q1134 14 1354 94M904 267Q1134 347 1364 267" stroke="#395A86" stroke-opacity=".22" stroke-width="1.3"/>
+  <path d="M899 180H1369M1134 40V320" stroke="#A8C7D9" stroke-opacity=".4" stroke-width="1" stroke-dasharray="3 7"/>
+</g>
+
+<!-- Flowing connection routes -->
+<g fill="none" stroke="url(#blue)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity=".8">
+  <path d="M950 95Q1034 131 1081 161T1214 135Q1281 112 1332 156"/>
+  <path d="M932 238Q1012 207 1080 204T1216 233Q1283 250 1330 214"/>
+  <path d="M1028 51Q1090 101 1134 180T1244 306"/>
+</g>
+<g fill="#FFFFFF" stroke="#395A86" stroke-width="2">
+  <circle cx="950" cy="95" r="6"/><circle cx="1081" cy="161" r="6"/>
+  <circle cx="1214" cy="135" r="6"/><circle cx="1332" cy="156" r="6"/>
+  <circle cx="932" cy="238" r="6"/><circle cx="1080" cy="204" r="6"/>
+  <circle cx="1216" cy="233" r="6"/><circle cx="1330" cy="214" r="6"/>
+  <circle cx="1028" cy="51" r="5"/><circle cx="1244" cy="306" r="5"/>
+</g>
+
+<!-- Central system core -->
+<circle cx="1134" cy="180" r="67" fill="#395A86" opacity=".07" filter="url(#soft)"/>
+<circle cx="1134" cy="180" r="53" fill="#FFFFFF" stroke="url(#blue)" stroke-width="2.5"/>
+<circle cx="1134" cy="180" r="42" fill="url(#pale)" stroke="#C7DFEA" stroke-width="1"/>
+<g stroke="#395A86" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M1111 181h15l9-15 10 29 9-14h14"/>
+  <circle cx="1111" cy="181" r="3" fill="#395A86"/>
+  <circle cx="1154" cy="195" r="3" fill="#526E99"/>
+  <circle cx="1173" cy="181" r="3" fill="#7792BA"/>
+</g></g></svg>
