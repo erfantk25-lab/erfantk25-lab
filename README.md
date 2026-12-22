@@ -10,17 +10,23 @@ I’m an MLOps Engineering student at Nackademin. In my projects, I train models
 
 ### FastAPI on Kubernetes
 
+![Container deployed to Kubernetes](kubernetes-card-mono.svg)
+
 In my **individual extension** to the team’s churn project, I traced an `exec format error` to a CPU architecture mismatch. I built the image for ARM64 and AMD64, then checked rollout, rollback and `/health` in `kind` and the course cluster.
 
 [My contribution](https://github.com/erfantk25-lab/fastapi-docker-ml-serving#my-contribution-at-a-glance) · [Kubernetes files](https://github.com/erfantk25-lab/fastapi-docker-ml-serving/tree/main/k8s)
 
 ### Taxi Price Prediction
 
+![Taxi icon](taxi-card-mono.svg)
+
 I connected a Streamlit interface to a FastAPI service and a scikit-learn fare model, and wrote API tests for valid and invalid inputs. The demo uses a Stockholm route to show the interface; the model was trained on synthetic fares, not local taxi prices.
 
 [Watch the demo](https://github.com/erfantk25-lab/taxi-prediction-fullstack-ERFAN#watch-the-app-estimate-a-fare) · [Explore the code](https://github.com/erfantk25-lab/taxi-prediction-fullstack-ERFAN)
 
 ### Machine Learning Coursework
+
+![Plot with a rising line](coursework-card-mono.svg)
 
 [Individual notebooks](https://github.com/erfantk25-lab/machine_learning_erfan_tahmasbikondroodi_mlops25) on data wrangling, regression and classification with pandas and scikit-learn.
 
@@ -29,6 +35,8 @@ I connected a Streamlit interface to a FastAPI service and a scikit-learn fare m
 *These are team projects.*
 
 ### Customer Churn CI/CD
+
+![Three steps in a CI/CD pipeline](churn-ci-card-mono.svg)
 
 [Five merged pull requests](https://github.com/LeoLindqvist123/ci-cd-pipeline/pulls?q=is%3Apr+is%3Amerged+author%3Aerfantk25-lab) cover drift detection, Docker builds and smoke tests, model versioning and Ruff in CI.
 
