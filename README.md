@@ -10,7 +10,7 @@ I’m an MLOps Engineering student at Nackademin. In my projects, I train models
 
 ### FastAPI on Kubernetes
 
-![Container deployed to Kubernetes](kubernetes-card-mono.svg)
+[![Team Docker benchmark: from approximately 620 MB to 378 MB uncompressed](docker-benchmark-portfolio.svg)](https://github.com/LeoLindqvist123/ci-cd-pipeline/pull/38/files)
 
 In my **individual extension** to the team’s churn project, I traced an `exec format error` to a CPU architecture mismatch. I built the image for ARM64 and AMD64, then checked rollout, rollback and `/health` in `kind` and the course cluster.
 
@@ -18,7 +18,7 @@ In my **individual extension** to the team’s churn project, I traced an `exec 
 
 ### Taxi Price Prediction
 
-![Taxi icon](taxi-card-mono.svg)
+![Taxi Prediction project banner](https://erfantk25-lab.github.io/assets/project-banners/taxi-mono.svg)
 
 I connected a Streamlit interface to a FastAPI service and a scikit-learn fare model, and wrote API tests for valid and invalid inputs. The demo uses a Stockholm route to show the interface; the model was trained on synthetic fares, not local taxi prices.
 
