@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="144" viewBox="0 0 480 144" role="img" aria-labelledby="title">
+<title id="title">Customer churn CI/CD</title>
+<rect width="480" height="144" fill="#fafafa"/>
+<g transform="translate(182 20)" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="39" width="23" height="26" rx="4"/><rect x="46.5" y="39" width="23" height="26" rx="4"/><rect x="81" y="39" width="23" height="26" rx="4"/><path d="M35 52h11.5m23 0H81m-63 0 4 4 7-8m23 4 4 4 7-8m24 4 4 4 7-8"/></g>
+</svg>
