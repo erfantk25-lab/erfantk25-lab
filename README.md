@@ -10,7 +10,7 @@ I’m an MLOps Engineering student at Nackademin. In my projects, I train models
 
 ### FastAPI on Kubernetes
 
-[![Team Docker benchmark: from approximately 620 MB to 378 MB uncompressed](docker-benchmark-portfolio.svg)](https://github.com/LeoLindqvist123/ci-cd-pipeline/pull/38/files)
+<a href="https://github.com/LeoLindqvist123/ci-cd-pipeline/pull/38/files"><img src="docker-benchmark-portfolio.svg?v=2" alt="Team Docker benchmark: from approximately 620 MB to 378 MB uncompressed" width="100%"></a>
 
 In my **individual extension** to the team’s churn project, I traced an `exec format error` to a CPU architecture mismatch. I built the image for ARM64 and AMD64, then checked rollout, rollback and `/health` in `kind` and the course cluster.
 
@@ -18,7 +18,7 @@ In my **individual extension** to the team’s churn project, I traced an `exec 
 
 ### Taxi Price Prediction
 
-![Taxi Prediction project banner](https://erfantk25-lab.github.io/assets/project-banners/taxi-mono.svg)
+<img src="https://erfantk25-lab.github.io/assets/project-banners/taxi-mono.svg" alt="Taxi Prediction project banner" width="100%">
 
 I connected a Streamlit interface to a FastAPI service and a scikit-learn fare model, and wrote API tests for valid and invalid inputs. The demo uses a Stockholm route to show the interface; the model was trained on synthetic fares, not local taxi prices.
 
@@ -26,7 +26,7 @@ I connected a Streamlit interface to a FastAPI service and a scikit-learn fare m
 
 ### Machine Learning Coursework
 
-![Plot with a rising line](coursework-card-mono.svg)
+<img src="coursework-card-mono.svg" alt="Plot with a rising line" width="100%">
 
 [Individual notebooks](https://github.com/erfantk25-lab/machine_learning_erfan_tahmasbikondroodi_mlops25) on data wrangling, regression and classification with pandas and scikit-learn.
 
@@ -36,7 +36,7 @@ I connected a Streamlit interface to a FastAPI service and a scikit-learn fare m
 
 ### Customer Churn CI/CD
 
-![Three steps in a CI/CD pipeline](churn-ci-card-mono.svg)
+<img src="churn-ci-card-mono.svg" alt="Three steps in a CI/CD pipeline" width="100%">
 
 [Five merged pull requests](https://github.com/LeoLindqvist123/ci-cd-pipeline/pulls?q=is%3Apr+is%3Amerged+author%3Aerfantk25-lab) cover drift detection, Docker builds and smoke tests, model versioning and Ruff in CI.
 
