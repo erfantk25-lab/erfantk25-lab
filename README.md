@@ -1,4 +1,4 @@
-![Erfan Tahmasebi – MLOps Engineering Student](profile-banner-mono.svg)
+![Erfan Tahmasebi – MLOps Engineering Student](profile-banner-mono.svg?v=2)
 
 **Seeking LIA 1 · 8 February–21 May 2027 · Stockholm or remote**
 
@@ -10,7 +10,7 @@ I study MLOps Engineering at Nackademin. My coursework focuses on getting ML mod
 
 ### FastAPI on Kubernetes
 
-![FastAPI on Kubernetes – individual extension](fastapi-featured-mono.svg)
+![FastAPI on Kubernetes – individual extension](fastapi-featured-mono.svg?v=2)
 
 I deployed the team’s customer-churn service to `kind` and the course cluster as an **individual extension**. I built ARM64 and AMD64 images, added health probes, and verified rollout and rollback in the course environments.
 
@@ -18,7 +18,7 @@ I deployed the team’s customer-churn service to `kind` and the course cluster 
 
 ### Taxi Price Prediction
 
-![Taxi Price Prediction – individual full-stack project](taxi-featured-mono.svg)
+![Taxi Price Prediction – individual full-stack project](taxi-featured-mono.svg?v=2)
 
 An **individual project** connecting a Streamlit interface to a FastAPI prediction service and a scikit-learn model. The recorded demo uses synthetic training data, not real Stockholm fares.
 
