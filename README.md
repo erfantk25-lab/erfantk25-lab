@@ -14,7 +14,7 @@ I’m an MLOps Engineering student at Nackademin. In my projects, I train models
 
 In my **individual extension** to the team’s churn project, I traced an `exec format error` to a CPU architecture mismatch. I built the image for ARM64 and AMD64, then checked rollout, rollback and `/health` in `kind` and the course cluster.
 
-[My contribution](https://github.com/erfantk25-lab/fastapi-docker-ml-serving#my-contribution-at-a-glance) · [Kubernetes files](https://github.com/erfantk25-lab/fastapi-docker-ml-serving/tree/main/k8s)
+[GitHub repo](https://github.com/erfantk25-lab/fastapi-docker-ml-serving) · [My contribution](https://github.com/erfantk25-lab/fastapi-docker-ml-serving#my-contribution-at-a-glance) · [Kubernetes files](https://github.com/erfantk25-lab/fastapi-docker-ml-serving/tree/main/k8s)
 
 ### Taxi Price Prediction
 
@@ -22,13 +22,15 @@ In my **individual extension** to the team’s churn project, I traced an `exec 
 
 I connected a Streamlit interface to a FastAPI service and a scikit-learn fare model, and wrote API tests for valid and invalid inputs. The demo uses a Stockholm route to show the interface; the model was trained on synthetic fares, not local taxi prices.
 
-[Watch the demo](https://github.com/erfantk25-lab/taxi-prediction-fullstack-ERFAN#watch-the-app-estimate-a-fare) · [Explore the code](https://github.com/erfantk25-lab/taxi-prediction-fullstack-ERFAN)
+[GitHub repo](https://github.com/erfantk25-lab/taxi-prediction-fullstack-ERFAN) · [Watch the demo](https://github.com/erfantk25-lab/taxi-prediction-fullstack-ERFAN#watch-the-app-estimate-a-fare)
 
 ### Machine Learning Coursework
 
 <img src="coursework-card-mono.svg" alt="Plot with a rising line" width="100%">
 
-[Individual notebooks](https://github.com/erfantk25-lab/machine_learning_erfan_tahmasbikondroodi_mlops25) on data wrangling, regression and classification with pandas and scikit-learn.
+Individual notebooks on data wrangling, regression and classification with pandas and scikit-learn.
+
+[GitHub repo](https://github.com/erfantk25-lab/machine_learning_erfan_tahmasbikondroodi_mlops25)
 
 ## Collaborative team projects
 
@@ -41,6 +43,8 @@ I connected a Streamlit interface to a FastAPI service and a scikit-learn fare m
 [Five merged pull requests](https://github.com/LeoLindqvist123/ci-cd-pipeline/pulls?q=is%3Apr+is%3Amerged+author%3Aerfantk25-lab) cover drift detection, Docker builds and smoke tests, model versioning and Ruff in CI.
 
 In one [measured comparison](https://github.com/LeoLindqvist123/ci-cd-pipeline/pull/38/files), my multi-stage Docker build reduced the team’s uncompressed image from **620 MB to 378 MB (about 39%)**.
+
+[GitHub repo](https://github.com/LeoLindqvist123/ci-cd-pipeline)
 
 ### Study Buddy RAG
 <p align="center">
@@ -56,7 +60,7 @@ A full-stack Retrieval-Augmented Generation study assistant that uses lecture ma
 - **LLMOps:** MLflow tracing and evaluation.
 - **Delivery:** Docker Compose and an Azure App Service deployment during development.
 
-[Project repository](https://github.com/LAjoyan/Fullstack_LLMops_Project) · [Architecture & data flow](https://github.com/erfantk25-lab/erfantk25-lab/blob/main/study-buddy-architecture.svg)
+[GitHub repo](https://github.com/LAjoyan/Fullstack_LLMops_Project) · [Architecture & data flow](https://github.com/erfantk25-lab/erfantk25-lab/blob/main/study-buddy-architecture.svg)
 
 ### Smart Grow — Edge Computing
 <p align="center">
@@ -72,7 +76,7 @@ An edge-IoT environmental monitoring system using a Raspberry Pi Pico W, local a
 - **Storage and monitoring:** TimescaleDB and Grafana dashboards.
 - **Notifications and simulation:** Discord alerts and a Wokwi simulation.
 
-[Project repository](https://github.com/erfantk25-lab/Edge-computing-project-) · [Architecture & data flow](https://github.com/erfantk25-lab/erfantk25-lab/blob/main/smart-grow-architecture.svg)
+[GitHub repo](https://github.com/erfantk25-lab/Edge-computing-project-) · [Architecture & data flow](https://github.com/erfantk25-lab/erfantk25-lab/blob/main/smart-grow-architecture.svg)
 
 ## Technical toolkit
 
