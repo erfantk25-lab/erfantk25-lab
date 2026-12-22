@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="144" viewBox="0 0 480 144" role="img" aria-labelledby="title">
+<title id="title">Kubernetes deployment</title>
+<rect width="480" height="144" fill="#fafafa"/>
+<g transform="translate(182 20)" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M58 14 95 35v40L58 96 21 75V35zM21 35l37 21 37-21M58 56v40M39 25l37 21"/></g>
+</svg>
